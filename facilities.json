@@ -1,8 +1,4 @@
 {
- "dataset": "dog-facilities-jp",
- "version": 1,
- "generatedAt": "2026-11-16",
- "count": 797,
  "facilities": [
   {
    "id": "e9d3be47b9ff",
@@ -29,7 +25,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:39:53.153Z"
+   "updatedAt": "2026-11-01T23:39:53.153Z",
+   "aliases": [
+    "&c"
+   ]
   },
   {
    "id": "3069b8fa0461",
@@ -80,10 +79,13 @@
    "shopsMemo": null,
    "phone": "080-2830-1577",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/3pozzo_cafe/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:58:30.735Z"
+   "updatedAt": "2026-11-02T00:58:30.735Z",
+   "aliases": [
+    "3POZZO cafe"
+   ]
   },
   {
    "id": "e78196a37faf",
@@ -107,7 +109,7 @@
    "shopsMemo": null,
    "phone": "090-3694-7466",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/91r_dogpark_cafe.niigata/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:58:30.714Z"
@@ -134,7 +136,7 @@
    "shopsMemo": null,
    "phone": "0569-33-9001",
    "url": "https://www.agrowinghill.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/agrowinghilldogrun/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:05:47.460Z"
@@ -164,7 +166,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:03:55.616Z"
+   "updatedAt": "2026-11-02T00:03:55.616Z",
+   "aliases": [
+    "ARISとANDY"
+   ]
   },
   {
    "id": "2a980add097f",
@@ -188,10 +193,13 @@
    "shopsMemo": null,
    "phone": "087-884-4066",
    "url": "https://ajimare.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/ajimare_/",
    "source": "公式サイト（住所は公式Instagramで確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:09:19.940Z"
+   "updatedAt": "2026-11-02T00:09:19.940Z",
+   "aliases": [
+    "Ajimare"
+   ]
   },
   {
    "id": "3becec2752c7",
@@ -218,7 +226,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:02:14.753Z"
+   "updatedAt": "2026-11-02T00:02:14.753Z",
+   "aliases": [
+    "Amour Wan Cafe"
+   ]
   },
   {
    "id": "0bf0ed9ed81c",
@@ -242,10 +253,13 @@
    "shopsMemo": null,
    "phone": "090-6846-2978",
    "url": "https://bambina-dog.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/bambina_pet__support_base/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:56:33.043Z"
+   "updatedAt": "2026-11-02T00:56:33.043Z",
+   "aliases": [
+    "BAMBINA"
+   ]
   },
   {
    "id": "337441f49f32",
@@ -296,10 +310,13 @@
    "shopsMemo": null,
    "phone": "0875-63-4196",
    "url": "https://baua-cafe.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/baua_cafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:09:19.976Z"
+   "updatedAt": "2026-11-02T00:09:19.976Z",
+   "aliases": [
+    "BAUA CAFE"
+   ]
   },
   {
    "id": "b466a664b622",
@@ -350,10 +367,13 @@
    "shopsMemo": null,
    "phone": "090-3441-0917",
    "url": "https://bamboos.p-kit.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/bamboos_18/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:44:03.960Z"
+   "updatedAt": "2026-11-01T23:44:03.960Z",
+   "aliases": [
+    "BamBoo's"
+   ]
   },
   {
    "id": "10d7aca73b48",
@@ -380,7 +400,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:39:53.204Z"
+   "updatedAt": "2026-11-01T23:39:53.204Z",
+   "aliases": [
+    "Bon-Ami Cafe&Dogrun"
+   ]
   },
   {
    "id": "60717db0a262",
@@ -404,7 +427,7 @@
    "shopsMemo": null,
    "phone": "080-6494-5591",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/bottle_palm_garden/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:15:10.954Z"
@@ -431,10 +454,13 @@
    "shopsMemo": null,
    "phone": "022-739-8755",
    "url": "https://bowmu.dog/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/bowmu_sendai/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:18:05.438Z"
+   "updatedAt": "2026-11-02T01:18:05.438Z",
+   "aliases": [
+    "Bowmu"
+   ]
   },
   {
    "id": "ab00fa4e27d3",
@@ -485,7 +511,7 @@
    "shopsMemo": null,
    "phone": "076-461-4009",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/612michiyo_mori/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:00.143Z"
@@ -515,7 +541,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:04.349Z"
+   "updatedAt": "2026-11-01T23:55:04.349Z",
+   "aliases": [
+    "CHANCE DOG FIELD"
+   ]
   },
   {
    "id": "06d19581c03b",
@@ -542,7 +571,10 @@
    "instagram": "https://www.instagram.com/childbox_/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:38.296Z"
+   "updatedAt": "2026-11-02T23:59:38.296Z",
+   "aliases": [
+    "CHILDBOX"
+   ]
   },
   {
    "id": "646bba760785",
@@ -569,7 +601,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:03:12.604Z"
+   "updatedAt": "2026-11-02T00:03:12.604Z",
+   "aliases": [
+    "CRAFT CIRCUS"
+   ]
   },
   {
    "id": "8adbbd9b519a",
@@ -596,7 +631,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:56.479Z"
+   "updatedAt": "2026-11-01T23:47:56.479Z",
+   "aliases": [
+    "Cafe & Dog Run Mou"
+   ]
   },
   {
    "id": "8f49baeeed4f",
@@ -623,7 +661,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:46:57.454Z"
+   "updatedAt": "2026-11-01T23:46:57.454Z",
+   "aliases": [
+    "Cafe & Dog Salon Blueberry"
+   ]
   },
   {
    "id": "edf8246305a0",
@@ -647,10 +688,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cappuri_n0318/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:38.238Z"
+   "updatedAt": "2026-11-02T00:11:38.238Z",
+   "aliases": [
+    "Cafe CAPPURI-N"
+   ]
   },
   {
    "id": "c50be98b1c86",
@@ -674,10 +718,13 @@
    "shopsMemo": null,
    "phone": "090-4637-0033",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/fleet.max0033/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:43.745Z"
+   "updatedAt": "2026-11-02T00:53:43.745Z",
+   "aliases": [
+    "Cafe Fleet"
+   ]
   },
   {
    "id": "6d94fb99a81b",
@@ -704,7 +751,10 @@
    "instagram": null,
    "source": "公式ブログ",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:32.550Z"
+   "updatedAt": "2026-11-01T23:47:32.550Z",
+   "aliases": [
+    "Cafe Luana Smile"
+   ]
   },
   {
    "id": "7e0e571ec396",
@@ -731,7 +781,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:54:33.062Z"
+   "updatedAt": "2026-11-01T23:54:33.062Z",
+   "aliases": [
+    "Cafe Remy"
+   ]
   },
   {
    "id": "dbb29b257d54",
@@ -755,10 +808,13 @@
    "shopsMemo": null,
    "phone": "086-238-4533",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/whitegarden208/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:12:12.843Z"
+   "updatedAt": "2026-11-02T00:12:12.843Z",
+   "aliases": [
+    "Cafe White Garden"
+   ]
   },
   {
    "id": "d62e11d3726e",
@@ -809,7 +865,7 @@
    "shopsMemo": null,
    "phone": "025-520-9988",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafel.cafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-01T23:52:09.247Z"
@@ -839,7 +895,10 @@
    "instagram": "https://www.instagram.com/cafe_marche/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:27.247Z"
+   "updatedAt": "2026-11-02T04:19:27.247Z",
+   "aliases": [
+    "Café Marché"
+   ]
   },
   {
    "id": "87a25d38bab2",
@@ -866,7 +925,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:11.213Z"
+   "updatedAt": "2026-11-01T23:38:11.213Z",
+   "aliases": [
+    "Café The Rodhos"
+   ]
   },
   {
    "id": "fc226f70bf99",
@@ -890,7 +952,7 @@
    "shopsMemo": null,
    "phone": "052-355-7677",
    "url": "https://dogcafe-run.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dcr_cafe_run/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:57:21.971Z"
@@ -917,7 +979,7 @@
    "shopsMemo": null,
    "phone": "076-442-9399",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/nine__92/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:58:30.817Z"
@@ -1055,7 +1117,10 @@
    "instagram": "https://www.instagram.com/doggarden_miyazaki/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:38.391Z"
+   "updatedAt": "2026-11-02T23:59:38.391Z",
+   "aliases": [
+    "DOG GARDEN 宮崎"
+   ]
   },
   {
    "id": "d44a669bb2d9",
@@ -1082,7 +1147,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:16:46.290Z"
+   "updatedAt": "2026-11-02T01:16:46.290Z",
+   "aliases": [
+    "DOG GARDEN 青森"
+   ]
   },
   {
    "id": "4fac9e31206a",
@@ -1109,7 +1177,10 @@
    "instagram": "https://www.instagram.com/corgicafe_doghill/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:38.341Z"
+   "updatedAt": "2026-11-02T23:59:38.341Z",
+   "aliases": [
+    "DOG HILL"
+   ]
   },
   {
    "id": "1a39ab2598aa",
@@ -1136,7 +1207,10 @@
    "instagram": null,
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:03:29.916Z"
+   "updatedAt": "2026-11-02T00:03:29.916Z",
+   "aliases": [
+    "DOG PARK 山国"
+   ]
   },
   {
    "id": "afa5a3f7944a",
@@ -1160,10 +1234,13 @@
    "shopsMemo": null,
    "phone": "0964-28-2404",
    "url": "https://teo-one.halfmoon.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/teo__one/",
    "source": "公式サイト（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:11:00.691Z"
+   "updatedAt": "2026-11-02T01:11:00.691Z",
+   "aliases": [
+    "DOG RUN & CAFE Teo One"
+   ]
   },
   {
    "id": "e0186a14d762",
@@ -1214,10 +1291,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/g_rasik_/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:09:19.955Z"
+   "updatedAt": "2026-11-02T00:09:19.955Z",
+   "aliases": [
+    "DOG RUN CAFE G-RASIK"
+   ]
   },
   {
    "id": "9dc8daa57cd3",
@@ -1244,7 +1324,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:40:49.304Z"
+   "updatedAt": "2026-11-01T23:40:49.304Z",
+   "aliases": [
+    "DOG RUN FIELD KkK"
+   ]
   },
   {
    "id": "63dddeb705a3",
@@ -1268,7 +1351,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": "https://dogrun-tokyo.jp",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun.tokyo/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:33.324Z"
@@ -1325,7 +1408,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:30.089Z"
+   "updatedAt": "2026-11-01T23:55:30.089Z",
+   "aliases": [
+    "DOG SQUARE iLio"
+   ]
   },
   {
    "id": "4d13af66f9ff",
@@ -1406,7 +1492,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:40:49.288Z"
+   "updatedAt": "2026-11-01T23:40:49.288Z",
+   "aliases": [
+    "DOGCAFE & FACTORY WOOF"
+   ]
   },
   {
    "id": "b0f4b581bb79",
@@ -1484,7 +1573,7 @@
    "shopsMemo": null,
    "phone": "080-3748-0607",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/puchipuchi0115/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-01T23:48:49.072Z"
@@ -1514,7 +1603,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:18:05.142Z"
+   "updatedAt": "2026-11-02T01:18:05.142Z",
+   "aliases": [
+    "DOGSPACE SMILEHOUSE"
+   ]
   },
   {
    "id": "28a81639bbcd",
@@ -1541,7 +1633,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:13:38.139Z"
+   "updatedAt": "2026-11-02T01:13:38.139Z",
+   "aliases": [
+    "DOGWAN"
+   ]
   },
   {
    "id": "bc388ecbe2fc",
@@ -1649,7 +1744,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:33.227Z"
+   "updatedAt": "2026-11-02T00:01:33.227Z",
+   "aliases": [
+    "Dog Cafe（中京区）"
+   ]
   },
   {
    "id": "e9838aec57ff",
@@ -1673,10 +1771,13 @@
    "shopsMemo": null,
    "phone": "045-717-6114",
    "url": "https://dogfield.jp",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogfield_suwazaka/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:58:56.657Z"
+   "updatedAt": "2026-11-02T00:58:56.657Z",
+   "aliases": [
+    "Dog Field 諏訪坂"
+   ]
   },
   {
    "id": "527ffca46e59",
@@ -1730,7 +1831,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:54:33.233Z"
+   "updatedAt": "2026-11-01T23:54:33.233Z",
+   "aliases": [
+    "Dog Line"
+   ]
   },
   {
    "id": "1e06ce03cac9",
@@ -1757,7 +1861,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:04.839Z"
+   "updatedAt": "2026-11-01T23:55:04.839Z",
+   "aliases": [
+    "Dog Park HULOT"
+   ]
   },
   {
    "id": "925ac637f128",
@@ -1781,7 +1888,7 @@
    "shopsMemo": null,
    "phone": "080-5203-4129",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogpark_oceans_fukui/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:00.228Z"
@@ -1811,7 +1918,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:56:17.150Z"
+   "updatedAt": "2026-11-01T23:56:17.150Z",
+   "aliases": [
+    "Dog Runs Well"
+   ]
   },
   {
    "id": "0a7069ab737c",
@@ -1835,10 +1945,13 @@
    "shopsMemo": "トリミングサロン併設のドッグカフェ（カフェは土曜日のみ営業、時間は公式情報で未確認）。愛犬・愛猫のトリミング姿を見ながら食事ができ、カフェのみの利用も可。ドッグランの有無は公式情報では未確認。情報は公式Instagramのbioで確認。",
    "phone": "0776-76-8501",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogsalon_cafe_chienka/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:49.186Z"
+   "updatedAt": "2026-11-01T23:48:49.186Z",
+   "aliases": [
+    "Dog Salon & Cafe chienka"
+   ]
   },
   {
    "id": "a70c317306fb",
@@ -1862,10 +1975,13 @@
    "shopsMemo": null,
    "phone": "080-4487-0047",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafe_warai_/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:55:44.914Z"
+   "updatedAt": "2026-11-02T00:55:44.914Z",
+   "aliases": [
+    "Dog Space & Cafe 和来"
+   ]
   },
   {
    "id": "0492decf623c",
@@ -1919,7 +2035,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:10:43.532Z"
+   "updatedAt": "2026-11-02T00:10:43.532Z",
+   "aliases": [
+    "Dog and Sea"
+   ]
   },
   {
    "id": "0036dbf625b4",
@@ -1946,7 +2065,10 @@
    "instagram": null,
    "source": "公式サイト（座標は地点情報で補完確認）",
    "checkedDate": "2026-11-10",
-   "updatedAt": "2026-11-10T03:36:23Z"
+   "updatedAt": "2026-11-10T03:36:23Z",
+   "aliases": [
+    "Dog cafe Dog run Dag"
+   ]
   },
   {
    "id": "b84399dc7f29",
@@ -1973,7 +2095,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:49.014Z"
+   "updatedAt": "2026-11-01T23:48:49.014Z",
+   "aliases": [
+    "Dog cafe panse"
+   ]
   },
   {
    "id": "6abbf9fec164",
@@ -1997,7 +2122,7 @@
    "shopsMemo": null,
    "phone": "090-6274-0325",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafe.325sunnygo/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-01T23:47:56.430Z"
@@ -2024,7 +2149,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogcafe_olive/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:16:46.504Z"
@@ -2054,7 +2179,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:45:14.094Z"
+   "updatedAt": "2026-11-01T23:45:14.094Z",
+   "aliases": [
+    "DogCafe wanwan"
+   ]
   },
   {
    "id": "b516342f5246",
@@ -2078,10 +2206,13 @@
    "shopsMemo": null,
    "phone": "080-2891-0536",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun_cafe.pic/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:47.623Z"
+   "updatedAt": "2026-11-02T00:00:47.623Z",
+   "aliases": [
+    "DogRun Cafe Pic"
+   ]
   },
   {
    "id": "e97f0d939e7e",
@@ -2108,7 +2239,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:32.683Z"
+   "updatedAt": "2026-11-01T23:47:32.683Z",
+   "aliases": [
+    "DogRun Wellness"
+   ]
   },
   {
    "id": "786d28114b0d",
@@ -2135,7 +2269,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:04.641Z"
+   "updatedAt": "2026-11-01T23:55:04.641Z",
+   "aliases": [
+    "DogRun&Cafe OneLove"
+   ]
   },
   {
    "id": "3186da614570",
@@ -2159,7 +2296,7 @@
    "shopsMemo": null,
    "phone": "024-573-7925",
    "url": "https://oinusamapark.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/oinusamapark.fukushima/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:18:05.249Z"
@@ -2186,10 +2323,13 @@
    "shopsMemo": null,
    "phone": "080-7499-3358",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/douxgarden/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:59:49.641Z"
+   "updatedAt": "2026-11-02T00:59:49.641Z",
+   "aliases": [
+    "Dogcafe & Run Douxgarden"
+   ]
   },
   {
    "id": "ce72977adb55",
@@ -2216,7 +2356,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:09.051Z"
+   "updatedAt": "2026-11-02T00:00:09.051Z",
+   "aliases": [
+    "Dogcafe BREEDER CAFE"
+   ]
   },
   {
    "id": "247be8786745",
@@ -2243,7 +2386,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:05:37.847Z"
+   "updatedAt": "2026-11-02T01:05:37.847Z",
+   "aliases": [
+    "Dogcafe BeBe"
+   ]
   },
   {
    "id": "a65c920266c6",
@@ -2297,7 +2443,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:32.650Z"
+   "updatedAt": "2026-11-01T23:47:32.650Z",
+   "aliases": [
+    "Doggy Paradise"
+   ]
   },
   {
    "id": "e5b4f385c6f0",
@@ -2324,7 +2473,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:53:32.464Z"
+   "updatedAt": "2026-11-01T23:53:32.464Z",
+   "aliases": [
+    "Doggy Park BELL HOUSE"
+   ]
   },
   {
    "id": "572aad9fb53e",
@@ -2351,7 +2503,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:11.446Z"
+   "updatedAt": "2026-11-01T23:38:11.446Z",
+   "aliases": [
+    "Doglle House"
+   ]
   },
   {
    "id": "0519a9be7c8f",
@@ -2375,7 +2530,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": "https://dogrunandcafe1wan.jimdofree.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun.and.cafe_1wan/",
    "source": "公式Instagram（座標は地点情報で補完確認）",
    "checkedDate": "2026-11-10",
    "updatedAt": "2026-11-10T03:36:23Z"
@@ -2402,7 +2557,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": "https://restplusdogcafe.wixsite.com/restplus",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogcafe_restplus/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:57:21.994Z"
@@ -2429,7 +2584,7 @@
    "shopsMemo": null,
    "phone": "0766-56-8728",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/paw_paradise_paw2/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:54:59.965Z"
@@ -2459,7 +2614,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:02:14.659Z"
+   "updatedAt": "2026-11-02T00:02:14.659Z",
+   "aliases": [
+    "Dyplus OSAKA KITA"
+   ]
   },
   {
    "id": "48d1d2fe26e8",
@@ -2510,10 +2668,13 @@
    "shopsMemo": null,
    "phone": "080-5303-1022",
    "url": "https://sakura.mhvc.jp/ekinoneki",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/ekinoneki/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:38.350Z"
+   "updatedAt": "2026-11-02T00:11:38.350Z",
+   "aliases": [
+    "EKINONEKI"
+   ]
   },
   {
    "id": "14e7b75f7828",
@@ -2699,10 +2860,13 @@
    "shopsMemo": null,
    "phone": "0749-52-6077",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/everyonescafe_biwa/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:07.221Z"
+   "updatedAt": "2026-11-02T00:01:07.221Z",
+   "aliases": [
+    "Every one's cafe"
+   ]
   },
   {
    "id": "02889fa0b015",
@@ -2729,7 +2893,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:39:53.184Z"
+   "updatedAt": "2026-11-01T23:39:53.184Z",
+   "aliases": [
+    "FLAT."
+   ]
   },
   {
    "id": "22cbe8b04e6b",
@@ -2756,7 +2923,10 @@
    "instagram": "https://www.instagram.com/fielddogsgarden/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:21.539Z"
+   "updatedAt": "2026-11-02T04:19:21.539Z",
+   "aliases": [
+    "FieldDogsGarden"
+   ]
   },
   {
    "id": "83b26ec1ef2c",
@@ -2783,7 +2953,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:11.405Z"
+   "updatedAt": "2026-11-01T23:38:11.405Z",
+   "aliases": [
+    "GOLDEN DOG FARm"
+   ]
   },
   {
    "id": "a5be7187b177",
@@ -2810,7 +2983,10 @@
    "instagram": "https://www.instagram.com/goodlaundryplace/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:11.084Z"
+   "updatedAt": "2026-11-02T04:19:11.084Z",
+   "aliases": [
+    "GOOD LAUNDRY PLACE 八尾店"
+   ]
   },
   {
    "id": "52016449051a",
@@ -2918,7 +3094,10 @@
    "instagram": "https://www.instagram.com/gooddog_jp/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:16.484Z"
+   "updatedAt": "2026-11-02T04:19:16.484Z",
+   "aliases": [
+    "Good Dog"
+   ]
   },
   {
    "id": "691b7d09ec09",
@@ -2942,7 +3121,7 @@
    "shopsMemo": null,
    "phone": "070-9118-2025",
    "url": "https://unlockos.io/places/green-dog-park",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/greendogpark.okayama/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:57:44.329Z"
@@ -2972,7 +3151,10 @@
    "instagram": "https://www.instagram.com/green_field_tennoji/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:11.072Z"
+   "updatedAt": "2026-11-02T04:19:11.072Z",
+   "aliases": [
+    "Green Field TENNOJI"
+   ]
   },
   {
    "id": "b153f225c300",
@@ -2999,7 +3181,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:33.250Z"
+   "updatedAt": "2026-11-02T00:01:33.250Z",
+   "aliases": [
+    "GreenGarden DOGCAFE"
+   ]
   },
   {
    "id": "0b984e4c85e6",
@@ -3026,7 +3211,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:11.323Z"
+   "updatedAt": "2026-11-01T23:38:11.323Z",
+   "aliases": [
+    "HAMA&WAN"
+   ]
   },
   {
    "id": "cbbe4dc72ceb",
@@ -3050,10 +3238,13 @@
    "shopsMemo": null,
    "phone": "059-335-8658",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/howl.dogpark/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:02:50.365Z"
+   "updatedAt": "2026-11-02T01:02:50.365Z",
+   "aliases": [
+    "HOWL SUZUKA INDOOR DOGPARK"
+   ]
   },
   {
    "id": "b4262f055f50",
@@ -3080,7 +3271,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:05:37.866Z"
+   "updatedAt": "2026-11-02T01:05:37.866Z",
+   "aliases": [
+    "HUWAN"
+   ]
   },
   {
    "id": "d4f556075db7",
@@ -3107,7 +3301,10 @@
    "instagram": null,
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:03:29.939Z"
+   "updatedAt": "2026-11-02T00:03:29.939Z",
+   "aliases": [
+    "Happy Lamp"
+   ]
   },
   {
    "id": "e3e2f4b4e698",
@@ -3134,7 +3331,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:49:56.810Z"
+   "updatedAt": "2026-11-01T23:49:56.810Z",
+   "aliases": [
+    "Heart2 Dog"
+   ]
   },
   {
    "id": "5f0e01528c5f",
@@ -3185,10 +3385,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/inu_musubi/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:56:32.938Z"
+   "updatedAt": "2026-11-02T00:56:32.938Z",
+   "aliases": [
+    "INU-MUSUBI"
+   ]
   },
   {
    "id": "71069057a4ae",
@@ -3212,10 +3415,13 @@
    "shopsMemo": null,
    "phone": "044-863-9223",
    "url": "https://inukbase.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/inuk.inc/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:54:33.270Z"
+   "updatedAt": "2026-11-01T23:54:33.270Z",
+   "aliases": [
+    "INUK BASE"
+   ]
   },
   {
    "id": "4ac31b2c2daa",
@@ -3242,7 +3448,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:08:05.578Z"
+   "updatedAt": "2026-11-02T01:08:05.578Z",
+   "aliases": [
+    "J.B.HOUSE"
+   ]
   },
   {
    "id": "d23298889a15",
@@ -3269,7 +3478,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:59.523Z"
+   "updatedAt": "2026-11-01T23:38:59.523Z",
+   "aliases": [
+    "JACK GAIN"
+   ]
   },
   {
    "id": "92d298a7c9fd",
@@ -3296,7 +3508,10 @@
    "instagram": "https://www.instagram.com/jazzydog.japan/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:30.593Z"
+   "updatedAt": "2026-11-02T07:19:30.593Z",
+   "aliases": [
+    "JAZZY DOG"
+   ]
   },
   {
    "id": "4fe54b2665d6",
@@ -3320,10 +3535,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/jojonomori/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:09.846Z"
+   "updatedAt": "2026-11-02T00:11:09.846Z",
+   "aliases": [
+    "JOJONOMORI"
+   ]
   },
   {
    "id": "3d55cd9f29e8",
@@ -3350,7 +3568,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:03:12.784Z"
+   "updatedAt": "2026-11-02T00:03:12.784Z",
+   "aliases": [
+    "KARIKO RESORT ドッグラン"
+   ]
   },
   {
    "id": "06e5f3cfab00",
@@ -3374,10 +3595,13 @@
    "shopsMemo": null,
    "phone": "0855-92-0001",
    "url": "http://www.kazenokuni.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/kazenokuni.resort/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:10:14.370Z"
+   "updatedAt": "2026-11-02T00:10:14.370Z",
+   "aliases": [
+    "KAZENOKUNI IWAMI RESORT & STAYS ドッグラン"
+   ]
   },
   {
    "id": "1e9e6711030d",
@@ -3401,7 +3625,7 @@
    "shopsMemo": null,
    "phone": "0586-80-3810",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/kazu_cafe2025/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:57:21.699Z"
@@ -3431,7 +3655,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-03T00:00:38.826Z"
+   "updatedAt": "2026-11-03T00:00:38.826Z",
+   "aliases": [
+    "KENSOドッグラン"
+   ]
   },
   {
    "id": "cd17fd8e9431",
@@ -3455,10 +3682,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/kopilulu.cafe/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:49:56.721Z"
+   "updatedAt": "2026-11-01T23:49:56.721Z",
+   "aliases": [
+    "KOPILULU CAFE"
+   ]
   },
   {
    "id": "85ea5382088e",
@@ -3509,10 +3739,13 @@
    "shopsMemo": null,
    "phone": "070-8953-6274",
    "url": "http://www.kisarazuhouse.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/kisarazuhouse/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:56:33.106Z"
+   "updatedAt": "2026-11-02T00:56:33.106Z",
+   "aliases": [
+    "Kisarazu House"
+   ]
   },
   {
    "id": "7e2443accb9e",
@@ -3566,7 +3799,10 @@
    "instagram": null,
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:13:38.326Z"
+   "updatedAt": "2026-11-02T01:13:38.326Z",
+   "aliases": [
+    "LA BLANC MOON"
+   ]
   },
   {
    "id": "7b9e44f216ed",
@@ -3590,10 +3826,13 @@
    "shopsMemo": null,
    "phone": "0859-21-2261",
    "url": "https://www.forwan.jp",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/ld.cafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:43.819Z"
+   "updatedAt": "2026-11-02T00:53:43.819Z",
+   "aliases": [
+    "LD.cafe"
+   ]
   },
   {
    "id": "c4a9db47b741",
@@ -3620,7 +3859,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:52:46.468Z"
+   "updatedAt": "2026-11-01T23:52:46.468Z",
+   "aliases": [
+    "LUCY RESORT"
+   ]
   },
   {
    "id": "a754793360b1",
@@ -3644,7 +3886,7 @@
    "shopsMemo": null,
    "phone": "045-577-9350",
    "url": "https://latere.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/latere_garden/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:33.348Z"
@@ -3671,10 +3913,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/le.bull_fukui/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:58:30.804Z"
+   "updatedAt": "2026-11-02T00:58:30.804Z",
+   "aliases": [
+    "Le.Bull"
+   ]
   },
   {
    "id": "4b11675599be",
@@ -3698,10 +3943,13 @@
    "shopsMemo": null,
    "phone": "092-409-1712",
    "url": "https://lechiengroup.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/lechien_cafe/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:05:37.768Z"
+   "updatedAt": "2026-11-02T01:05:37.768Z",
+   "aliases": [
+    "LeChien"
+   ]
   },
   {
    "id": "3cefb1319e9f",
@@ -3755,7 +4003,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:52.733Z"
+   "updatedAt": "2026-11-01T23:55:52.733Z",
+   "aliases": [
+    "Les deux Bleue ららぽーと豊洲店"
+   ]
   },
   {
    "id": "fa3991b70c7b",
@@ -3782,7 +4033,10 @@
    "instagram": "https://www.instagram.com/doggarden_luluqueue/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:16.388Z"
+   "updatedAt": "2026-11-02T04:19:16.388Z",
+   "aliases": [
+    "LuluQueue"
+   ]
   },
   {
    "id": "9c8854e906fa",
@@ -3806,10 +4060,13 @@
    "shopsMemo": null,
    "phone": "0742-81-9020",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/m_fordogs/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:55:44.643Z"
+   "updatedAt": "2026-11-02T00:55:44.643Z",
+   "aliases": [
+    "M - for Dogs"
+   ]
   },
   {
    "id": "cd03e17e006e",
@@ -3836,7 +4093,10 @@
    "instagram": "https://www.instagram.com/mellow.kisakihama/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:38.223Z"
+   "updatedAt": "2026-11-02T23:59:38.223Z",
+   "aliases": [
+    "MELLOW CAFE"
+   ]
   },
   {
    "id": "260a76369b7e",
@@ -3860,7 +4120,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/ikastagrammmmm/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:58:30.830Z"
@@ -3887,10 +4147,13 @@
    "shopsMemo": "文殊山のふもとの古民家カフェで、わんちゃん同伴OK（縁側に犬専用スペースあり）。ドッグランの有無は公式情報では未確認（紹介サイトでは屋外ドッグランがあると紹介）。独立したホームページはなく、情報は公式Instagramのbioで確認。",
    "phone": "0776-50-1227",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/monjyucafe826/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:49.123Z"
+   "updatedAt": "2026-11-01T23:48:49.123Z",
+   "aliases": [
+    "MONJYU CAFE"
+   ]
   },
   {
    "id": "2e24bbb1e22e",
@@ -3914,7 +4177,7 @@
    "shopsMemo": null,
    "phone": "0952-77-0231",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/more_wan.saga/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:08:05.547Z"
@@ -4130,10 +4393,13 @@
    "shopsMemo": null,
    "phone": "0599-24-0021",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/niwacafe_dogrun/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:21.659Z"
+   "updatedAt": "2026-11-02T00:57:21.659Z",
+   "aliases": [
+    "NIWA＋ cafe&dogrun"
+   ]
   },
   {
    "id": "532120956ec3",
@@ -4157,7 +4423,7 @@
    "shopsMemo": null,
    "phone": "090-2880-0177",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/npo_wish0405/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:16:46.355Z"
@@ -4187,7 +4453,10 @@
    "instagram": "https://www.instagram.com/olu_takeo_doghotel/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:30.499Z"
+   "updatedAt": "2026-11-02T07:19:30.499Z",
+   "aliases": [
+    "Olu"
+   ]
   },
   {
    "id": "d74ee55564f6",
@@ -4214,7 +4483,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:11.478Z"
+   "updatedAt": "2026-11-01T23:38:11.478Z",
+   "aliases": [
+    "Only・WAN 愛犬のお庭"
+   ]
   },
   {
    "id": "016b35e58c65",
@@ -4268,7 +4540,10 @@
    "instagram": "https://www.instagram.com/pawpaw.dogrun/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:11.058Z"
+   "updatedAt": "2026-11-02T04:19:11.058Z",
+   "aliases": [
+    "PAWPAW"
+   ]
   },
   {
    "id": "f9777fd8ad6d",
@@ -4292,7 +4567,7 @@
    "shopsMemo": null,
    "phone": "0564-20-9114",
    "url": "https://pawtopia.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/pawtopia_dogparadise/",
    "source": "公式サイト（住所・座標は地点情報で補完確認）",
    "checkedDate": "2026-11-10",
    "updatedAt": "2026-11-10T03:36:23Z"
@@ -4322,7 +4597,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:52:46.506Z"
+   "updatedAt": "2026-11-01T23:52:46.506Z",
+   "aliases": [
+    "PENNY LANE つくば店"
+   ]
   },
   {
    "id": "96eadd57435f",
@@ -4349,7 +4627,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:33.267Z"
+   "updatedAt": "2026-11-02T00:01:33.267Z",
+   "aliases": [
+    "Parking Cafe ReUnion 本店"
+   ]
   },
   {
    "id": "2ba514fbd038",
@@ -4430,7 +4711,10 @@
    "instagram": null,
    "source": "あわら市観光協会公式ページ",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:48.977Z"
+   "updatedAt": "2026-11-01T23:48:48.977Z",
+   "aliases": [
+    "Qooooo!"
+   ]
   },
   {
    "id": "586124860278",
@@ -4457,7 +4741,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:56:17.194Z"
+   "updatedAt": "2026-11-01T23:56:17.194Z",
+   "aliases": [
+    "RAIN DOGS"
+   ]
   },
   {
    "id": "03dc4a7cd75f",
@@ -4484,7 +4771,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:53:32.371Z"
+   "updatedAt": "2026-11-01T23:53:32.371Z",
+   "aliases": [
+    "RAMBER DOG FIELD"
+   ]
   },
   {
    "id": "4877d1810be5",
@@ -4511,7 +4801,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:59.584Z"
+   "updatedAt": "2026-11-01T23:38:59.584Z",
+   "aliases": [
+    "ROSA FIELD"
+   ]
   },
   {
    "id": "8ca1904d6395",
@@ -4538,7 +4831,10 @@
    "instagram": "https://www.instagram.com/rosso.coffee.stand/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:16.411Z"
+   "updatedAt": "2026-11-02T04:19:16.411Z",
+   "aliases": [
+    "ROSSO"
+   ]
   },
   {
    "id": "556077777876",
@@ -4565,7 +4861,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:52:46.591Z"
+   "updatedAt": "2026-11-01T23:52:46.591Z",
+   "aliases": [
+    "ROYAL GREEN DOG RUN"
+   ]
   },
   {
    "id": "c2666b0645d0",
@@ -4589,10 +4888,13 @@
    "shopsMemo": null,
    "phone": "0776-84-2903",
    "url": "https://rs-cafedog.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/rs.cafe.dog0211/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:49.098Z"
+   "updatedAt": "2026-11-01T23:48:49.098Z",
+   "aliases": [
+    "RS cafe＋dog"
+   ]
   },
   {
    "id": "d45344c3f28d",
@@ -4670,10 +4972,13 @@
    "shopsMemo": null,
    "phone": "0744-46-9033",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/roundcafe.0716/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:55:45.114Z"
+   "updatedAt": "2026-11-02T00:55:45.114Z",
+   "aliases": [
+    "RoundCafe"
+   ]
   },
   {
    "id": "52c1787aaf51",
@@ -4727,7 +5032,10 @@
    "instagram": "https://www.instagram.com/sabbath_0713/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:21.394Z"
+   "updatedAt": "2026-11-02T04:19:21.394Z",
+   "aliases": [
+    "SABBATH"
+   ]
   },
   {
    "id": "108eea237031",
@@ -4751,7 +5059,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/sakura_privatedogrun/",
    "source": "公式Instagram（住所・座標は地点情報で補完確認）",
    "checkedDate": "2026-11-10",
    "updatedAt": "2026-11-10T03:36:23Z"
@@ -4781,7 +5089,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:56.495Z"
+   "updatedAt": "2026-11-01T23:47:56.495Z",
+   "aliases": [
+    "SARAI DOGRUN＆CAFE"
+   ]
   },
   {
    "id": "c1634a530ddb",
@@ -4835,7 +5146,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:56.511Z"
+   "updatedAt": "2026-11-01T23:47:56.511Z",
+   "aliases": [
+    "SHIPPO CAFE"
+   ]
   },
   {
    "id": "82567d60c7d5",
@@ -4862,7 +5176,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:22:32.846Z"
+   "updatedAt": "2026-11-01T23:22:32.846Z",
+   "aliases": [
+    "SK"
+   ]
   },
   {
    "id": "37bcf4c8a6dc",
@@ -4886,7 +5203,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/sansan_dogspace/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:00.279Z"
@@ -4913,10 +5230,13 @@
    "shopsMemo": null,
    "phone": "070-9009-5062",
    "url": "https://shu-soco.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/shu_soco/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:38.289Z"
+   "updatedAt": "2026-11-02T00:11:38.289Z",
+   "aliases": [
+    "Shu Soco."
+   ]
   },
   {
    "id": "65f6e6d87940",
@@ -4967,10 +5287,13 @@
    "shopsMemo": null,
    "phone": "072-649-2266",
    "url": "http://the-farm.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/farm_field_/",
    "source": "公式Instagram（住所は母体施設公式サイトで確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:59:49.719Z"
+   "updatedAt": "2026-11-02T00:59:49.719Z",
+   "aliases": [
+    "THE FARM FIELD"
+   ]
   },
   {
    "id": "5f7780cac882",
@@ -4997,7 +5320,10 @@
    "instagram": "https://www.instagram.com/totomato_ig/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:30.533Z"
+   "updatedAt": "2026-11-02T07:19:30.533Z",
+   "aliases": [
+    "TOTOMATO"
+   ]
   },
   {
    "id": "d839ecc9675b",
@@ -5024,7 +5350,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:09:20.008Z"
+   "updatedAt": "2026-11-02T00:09:20.008Z",
+   "aliases": [
+    "Takeout and Dog Run 88"
+   ]
   },
   {
    "id": "2b5fa564a125",
@@ -5048,10 +5377,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/teddy._wan/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:43.848Z"
+   "updatedAt": "2026-11-02T00:53:43.848Z",
+   "aliases": [
+    "Teddy"
+   ]
   },
   {
    "id": "1ea7779df395",
@@ -5075,10 +5407,13 @@
    "shopsMemo": null,
    "phone": "075-852-1110",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/tda_plus_dog/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:55:45.055Z"
+   "updatedAt": "2026-11-02T00:55:45.055Z",
+   "aliases": [
+    "Tentation d'Ange +Dog"
+   ]
   },
   {
    "id": "5e0d9e2ebd6a",
@@ -5105,7 +5440,10 @@
    "instagram": "https://www.instagram.com/kusu__wanco__hygge2025/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:48.005Z"
+   "updatedAt": "2026-11-02T07:19:48.005Z",
+   "aliases": [
+    "WANCO HYGGE"
+   ]
   },
   {
    "id": "62f6b28fbf30",
@@ -5132,7 +5470,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:54:33.157Z"
+   "updatedAt": "2026-11-01T23:54:33.157Z",
+   "aliases": [
+    "WANCOTT"
+   ]
   },
   {
    "id": "58de46686092",
@@ -5159,7 +5500,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:52:46.542Z"
+   "updatedAt": "2026-11-01T23:52:46.542Z",
+   "aliases": [
+    "WANDRY"
+   ]
   },
   {
    "id": "d193b807335f",
@@ -5186,7 +5530,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:08:26.044Z"
+   "updatedAt": "2026-11-02T00:08:26.044Z",
+   "aliases": [
+    "WANHOUSE"
+   ]
   },
   {
    "id": "6f549d2b8db2",
@@ -5210,10 +5557,13 @@
    "shopsMemo": null,
    "phone": "0880-35-1589",
    "url": "https://wanlife-kochi.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/wanlife2014/",
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:13:03.374Z"
+   "updatedAt": "2026-11-02T00:13:03.374Z",
+   "aliases": [
+    "WANLIFE DOG VILLAGE"
+   ]
   },
   {
    "id": "b14402fa5b9f",
@@ -5240,7 +5590,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:30.004Z"
+   "updatedAt": "2026-11-01T23:55:30.004Z",
+   "aliases": [
+    "WANport／cafe sun's"
+   ]
   },
   {
    "id": "359994c059fb",
@@ -5267,7 +5620,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:02:14.805Z"
+   "updatedAt": "2026-11-02T00:02:14.805Z",
+   "aliases": [
+    "WHATAWON"
+   ]
   },
   {
    "id": "a45bf36bebbf",
@@ -5291,7 +5647,7 @@
    "shopsMemo": null,
    "phone": "092-332-2728",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/with_dog_coffee/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:05:37.884Z"
@@ -5318,10 +5674,13 @@
    "shopsMemo": null,
    "phone": "090-5302-8989",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/wag_nakashibetsu/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:13:38.282Z"
+   "updatedAt": "2026-11-02T01:13:38.282Z",
+   "aliases": [
+    "Wag"
+   ]
   },
   {
    "id": "ad1fa43ed18e",
@@ -5348,7 +5707,10 @@
    "instagram": "https://www.instagram.com/wan_wan0525/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:48.085Z"
+   "updatedAt": "2026-11-02T07:19:48.085Z",
+   "aliases": [
+    "Wan Wan"
+   ]
   },
   {
    "id": "f6a46502daee",
@@ -5375,7 +5737,10 @@
    "instagram": null,
    "source": "公式サイト（座標は地点情報で補完確認）",
    "checkedDate": "2026-11-10",
-   "updatedAt": "2026-11-10T03:36:23Z"
+   "updatedAt": "2026-11-10T03:36:23Z",
+   "aliases": [
+    "WanEns"
+   ]
   },
   {
    "id": "fbd7f6866374",
@@ -5429,7 +5794,10 @@
    "instagram": "https://www.instagram.com/akohana_dogrun.cafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:16.465Z"
+   "updatedAt": "2026-11-02T04:19:16.465Z",
+   "aliases": [
+    "akohana"
+   ]
   },
   {
    "id": "241dcfcec22e",
@@ -5453,10 +5821,13 @@
    "shopsMemo": null,
    "phone": "0980-43-5899",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/almarcafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:15:11.028Z"
+   "updatedAt": "2026-11-02T01:15:11.028Z",
+   "aliases": [
+    "almar café"
+   ]
   },
   {
    "id": "c5c14178c4cc",
@@ -5480,10 +5851,13 @@
    "shopsMemo": null,
    "phone": "080-5350-7842",
    "url": "https://www.dog-areaone.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/areaone0914/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:43.970Z"
+   "updatedAt": "2026-11-02T00:53:43.970Z",
+   "aliases": [
+    "areaONE"
+   ]
   },
   {
    "id": "58dfcf37e298",
@@ -5507,7 +5881,7 @@
    "shopsMemo": null,
    "phone": "023-615-8980",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/biz_creek_cafe_tendo/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:18:05.578Z"
@@ -5534,10 +5908,13 @@
    "shopsMemo": null,
    "phone": "0736-60-5073",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/chrp.2023/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:47.650Z"
+   "updatedAt": "2026-11-02T00:00:47.650Z",
+   "aliases": [
+    "cafe Chrp"
+   ]
   },
   {
    "id": "53f2f8a6f914",
@@ -5561,7 +5938,7 @@
    "shopsMemo": null,
    "phone": "080-7558-8620",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/haru.nire/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-01T23:52:09.218Z"
@@ -5591,7 +5968,10 @@
    "instagram": null,
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:18:05.409Z"
+   "updatedAt": "2026-11-02T01:18:05.409Z",
+   "aliases": [
+    "cafe Lino"
+   ]
   },
   {
    "id": "a327b10e6422",
@@ -5615,10 +5995,13 @@
    "shopsMemo": null,
    "phone": "0776-88-2323",
    "url": "https://cafemare.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafemare_1995/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:49.147Z"
+   "updatedAt": "2026-11-01T23:48:49.147Z",
+   "aliases": [
+    "cafe MARE"
+   ]
   },
   {
    "id": "3a03f7c18e0f",
@@ -5642,10 +6025,13 @@
    "shopsMemo": null,
    "phone": "075-205-5151",
    "url": "https://www.mont-kyoto.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/mont_kyoto/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:59:49.741Z"
+   "updatedAt": "2026-11-02T00:59:49.741Z",
+   "aliases": [
+    "cafe Mont"
+   ]
   },
   {
    "id": "580ccc7186d2",
@@ -5672,7 +6058,10 @@
    "instagram": "https://www.instagram.com/cafe.glad/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:27.137Z"
+   "updatedAt": "2026-11-02T04:19:27.137Z",
+   "aliases": [
+    "cafe glad"
+   ]
   },
   {
    "id": "c81fac221dfc",
@@ -5696,10 +6085,13 @@
    "shopsMemo": "犬用フードメニューあり、モーニング・日替わりランチあり。",
    "phone": "0575-46-2893",
    "url": "https://cafemofdog.wixsite.com/cafemof",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafemof/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:34:33.913Z"
+   "updatedAt": "2026-11-02T00:34:33.913Z",
+   "aliases": [
+    "cafe mof"
+   ]
   },
   {
    "id": "d51bee1ca36b",
@@ -5723,7 +6115,7 @@
    "shopsMemo": null,
    "phone": "0852-67-2960",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafe_wagging_tail2019/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:08:47.114Z"
@@ -5753,7 +6145,10 @@
    "instagram": "https://www.instagram.com/tony_and_chloe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:38.363Z"
+   "updatedAt": "2026-11-02T23:59:38.363Z",
+   "aliases": [
+    "café Tony&Chloe"
+   ]
   },
   {
    "id": "a5979a1cab99",
@@ -5777,10 +6172,13 @@
    "shopsMemo": null,
    "phone": "048-514-0699",
    "url": "http://calm2009.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/calm.2009/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:56:33.469Z"
+   "updatedAt": "2026-11-02T00:56:33.469Z",
+   "aliases": [
+    "calm"
+   ]
   },
   {
    "id": "eeeb7471e83c",
@@ -5804,10 +6202,13 @@
    "shopsMemo": null,
    "phone": "0745-56-3117",
    "url": "https://dogcafe-maple.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogcafemaple/",
    "source": "公式サイト（住所は公式Instagramで確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:08.999Z"
+   "updatedAt": "2026-11-02T00:00:08.999Z",
+   "aliases": [
+    "dog cafe maple"
+   ]
   },
   {
    "id": "a6821f942410",
@@ -5831,7 +6232,7 @@
    "shopsMemo": null,
    "phone": "0598-67-7452",
    "url": "https://sigandgrace.com/access",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/sigandgrace/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:02:50.410Z"
@@ -5858,10 +6259,13 @@
    "shopsMemo": null,
    "phone": "070-9125-1298",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun_kai/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:43.768Z"
+   "updatedAt": "2026-11-02T00:53:43.768Z",
+   "aliases": [
+    "dogrun KAI"
+   ]
   },
   {
    "id": "48f8471dcc2f",
@@ -5885,7 +6289,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/fanonplus_tabuse/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:53:43.926Z"
@@ -5912,7 +6316,7 @@
    "shopsMemo": null,
    "phone": "0827-93-4667",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/glee_green_garden/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:53:43.717Z"
@@ -5939,10 +6343,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/curry_hushhush/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:43.890Z"
+   "updatedAt": "2026-11-02T00:53:43.890Z",
+   "aliases": [
+    "hush hush"
+   ]
   },
   {
    "id": "d99e4ff4e183",
@@ -5966,10 +6373,13 @@
    "shopsMemo": null,
    "phone": "053-482-7083",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/lapaix.8/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:21.724Z"
+   "updatedAt": "2026-11-02T00:57:21.724Z",
+   "aliases": [
+    "lapaix"
+   ]
   },
   {
    "id": "fd8308e3105d",
@@ -5993,10 +6403,13 @@
    "shopsMemo": null,
    "phone": "072-489-5888",
    "url": "https://mame-cafe.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/mame_cafe_kaizuka/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:59:49.703Z"
+   "updatedAt": "2026-11-02T00:59:49.703Z",
+   "aliases": [
+    "mame cafe"
+   ]
   },
   {
    "id": "34f3d79acc43",
@@ -6020,7 +6433,7 @@
    "shopsMemo": null,
    "phone": "090-9556-9250",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dog_cafe_momoca/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:57:44.279Z"
@@ -6047,10 +6460,13 @@
    "shopsMemo": null,
    "phone": "0995-73-6885",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/mijicafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:06:39.570Z"
+   "updatedAt": "2026-11-02T01:06:39.570Z",
+   "aliases": [
+    "mijicafe"
+   ]
   },
   {
    "id": "7345b7eb908a",
@@ -6074,7 +6490,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/mugicafe_kyoto/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:44.855Z"
@@ -6104,7 +6520,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:39:53.083Z"
+   "updatedAt": "2026-11-01T23:39:53.083Z",
+   "aliases": [
+    "one two Skip"
+   ]
   },
   {
    "id": "3df3187263b9",
@@ -6155,7 +6574,7 @@
    "shopsMemo": null,
    "phone": "0247-33-0102",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/paanidogcafe/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:18:05.455Z"
@@ -6182,10 +6601,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/papillote_fukui/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:49.037Z"
+   "updatedAt": "2026-11-01T23:48:49.037Z",
+   "aliases": [
+    "papillote"
+   ]
   },
   {
    "id": "dd242fca9485",
@@ -6209,10 +6631,13 @@
    "shopsMemo": null,
    "phone": "054-285-5688",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/ruruplus_shizuoka/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:21.845Z"
+   "updatedAt": "2026-11-02T00:57:21.845Z",
+   "aliases": [
+    "ruru plus"
+   ]
   },
   {
    "id": "1426fa6349e1",
@@ -6266,7 +6691,10 @@
    "instagram": "https://www.instagram.com/shippo_kagoshima/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:46.276Z"
+   "updatedAt": "2026-11-02T23:59:46.276Z",
+   "aliases": [
+    "shippo ドッグラン"
+   ]
   },
   {
    "id": "0c72f4798485",
@@ -6290,7 +6718,7 @@
    "shopsMemo": null,
    "phone": "080-6637-7322",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/sky_de_sky_2022/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:33.014Z"
@@ -6320,7 +6748,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:07.110Z"
+   "updatedAt": "2026-11-02T00:01:07.110Z",
+   "aliases": [
+    "three C"
+   ]
   },
   {
    "id": "127dadfefc9b",
@@ -6344,10 +6775,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/_village_cafe_/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:56:33.251Z"
+   "updatedAt": "2026-11-02T00:56:33.251Z",
+   "aliases": [
+    "village cafe"
+   ]
   },
   {
    "id": "2c0519ac3c9f",
@@ -6398,10 +6832,13 @@
    "shopsMemo": null,
    "phone": "090-9803-9697",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/wan_yard_sona_offcial/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:58:56.598Z"
+   "updatedAt": "2026-11-02T00:58:56.598Z",
+   "aliases": [
+    "wan_yard_sona"
+   ]
   },
   {
    "id": "9c4cf472e392",
@@ -6428,7 +6865,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:18:05.371Z"
+   "updatedAt": "2026-11-02T01:18:05.371Z",
+   "aliases": [
+    "withDOG"
+   ]
   },
   {
    "id": "b4a9e393320c",
@@ -6455,7 +6895,10 @@
    "instagram": "https://www.instagram.com/zelkova1202/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-03T00:00:33.109Z"
+   "updatedAt": "2026-11-03T00:00:33.109Z",
+   "aliases": [
+    "zelkova"
+   ]
   },
   {
    "id": "f91fe6c716d1",
@@ -6482,7 +6925,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:39:52.934Z"
+   "updatedAt": "2026-11-01T23:39:52.934Z",
+   "aliases": [
+    "〇〇 Dogrun&cafe"
+   ]
   },
   {
    "id": "651ede622ec0",
@@ -6587,7 +7033,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/ashiatodeliciousfood/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:08:47.073Z"
@@ -6614,10 +7060,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/antowan0225/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:58:30.778Z"
+   "updatedAt": "2026-11-02T00:58:30.778Z",
+   "aliases": [
+    "あんとわん"
+   ]
   },
   {
    "id": "f4c2e4d39cd7",
@@ -6695,7 +7144,7 @@
    "shopsMemo": null,
    "phone": "076-218-4482",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/izuminoterrace/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:58:30.791Z"
@@ -6725,7 +7174,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:04.812Z"
+   "updatedAt": "2026-11-01T23:55:04.812Z",
+   "aliases": [
+    "いぬかふぇ まいら"
+   ]
   },
   {
    "id": "0b40a5275a89",
@@ -6752,7 +7204,10 @@
    "instagram": null,
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:13:37.949Z"
+   "updatedAt": "2026-11-02T01:13:37.949Z",
+   "aliases": [
+    "いぬのあし湯ドッグラン"
+   ]
   },
   {
    "id": "bc9739b4de4f",
@@ -6887,7 +7342,10 @@
    "instagram": null,
    "source": "公式サイト（岡山県公式観光ガイドで住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:16:01.704Z"
+   "updatedAt": "2026-11-02T00:16:01.704Z",
+   "aliases": [
+    "おかやまフォレストパーク ドイツの森 ドッグラン"
+   ]
   },
   {
    "id": "6b467fdf508c",
@@ -6965,7 +7423,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": "http://kabataresort.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/kabataresort/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:44.837Z"
@@ -7127,7 +7585,7 @@
    "shopsMemo": null,
    "phone": "0955-80-0023",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/gohan_ikoi/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:08:05.681Z"
@@ -7211,7 +7669,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:54:33.335Z"
+   "updatedAt": "2026-11-01T23:54:33.335Z",
+   "aliases": [
+    "しっぽ舗ドッグラン"
+   ]
   },
   {
    "id": "2399f7e0b101",
@@ -7262,7 +7723,7 @@
    "shopsMemo": null,
    "phone": "086-897-6760",
    "url": "https://www.dogcat-hogo.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogparkinfo/",
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:16:01.673Z"
@@ -7478,7 +7939,7 @@
    "shopsMemo": null,
    "phone": "082-554-9633",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/tokki.kitchen.dogrun/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:53:44.214Z"
@@ -7586,10 +8047,13 @@
    "shopsMemo": null,
    "phone": "0184-74-3767",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogwag_nikaho/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:16:46.387Z"
+   "updatedAt": "2026-11-02T01:16:46.387Z",
+   "aliases": [
+    "にかほ陣屋 DOG WAG"
+   ]
   },
   {
    "id": "b2b21b37b0d5",
@@ -7640,7 +8104,7 @@
    "shopsMemo": null,
    "phone": "090-9046-6366",
    "url": "https://www.hasamaji.jp",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/hasamaji.jp/",
    "source": "公式Instagram（住所は公式リンク先の予約掲載で確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:59:49.686Z"
@@ -7667,7 +8131,7 @@
    "shopsMemo": null,
    "phone": "089-993-3535",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun_paru/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:11:38.272Z"
@@ -7724,7 +8188,10 @@
    "instagram": "https://www.instagram.com/hiraya___/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-03T00:00:33.074Z"
+   "updatedAt": "2026-11-03T00:00:33.074Z",
+   "aliases": [
+    "ひら埜"
+   ]
   },
   {
    "id": "a6b16de3bb3e",
@@ -7805,7 +8272,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:08:26.183Z"
+   "updatedAt": "2026-11-02T00:08:26.183Z",
+   "aliases": [
+    "ひろしま遊学の森 広島市森林公園 ドッグガーデン"
+   ]
   },
   {
    "id": "7fda737e8963",
@@ -7832,7 +8302,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:08:26.078Z"
+   "updatedAt": "2026-11-02T00:08:26.078Z",
+   "aliases": [
+    "ひろしま遊学の森 広島県緑化センター わんこひろば"
+   ]
   },
   {
    "id": "9d0cf62a600e",
@@ -8018,7 +8491,7 @@
    "shopsMemo": null,
    "phone": "0883-87-8811",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/mikamokissa/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:53:44.054Z"
@@ -8129,7 +8602,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:12:12.802Z"
+   "updatedAt": "2026-11-02T00:12:12.802Z",
+   "aliases": [
+    "みやま公園 ドッグラン"
+   ]
   },
   {
    "id": "5c20c10c165b",
@@ -8180,10 +8656,13 @@
    "shopsMemo": null,
    "phone": "028-689-9938",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/yuinomori_dogcafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:04.733Z"
+   "updatedAt": "2026-11-01T23:55:04.733Z",
+   "aliases": [
+    "ゆいの杜ドッグカフェ"
+   ]
   },
   {
    "id": "584f17e246c4",
@@ -8210,7 +8689,10 @@
    "instagram": null,
    "source": "公式サイト（運営会社プレスリリース・高知県観光公式サイト）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:13:03.347Z"
+   "updatedAt": "2026-11-02T00:13:03.347Z",
+   "aliases": [
+    "ゆとりすとパークおおとよ ドッグラン"
+   ]
   },
   {
    "id": "e67c05f723c7",
@@ -8315,7 +8797,7 @@
    "shopsMemo": null,
    "phone": "03-5728-9328",
    "url": "https://wankonoshippp.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/wankonoshippp/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:33.198Z"
@@ -8423,7 +8905,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": "https://wancollehouse.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/wancolle.house/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:44.814Z"
@@ -8453,7 +8935,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:52.844Z"
+   "updatedAt": "2026-11-01T23:55:52.844Z",
+   "aliases": [
+    "わんダフルネイチャーヴィレッジ"
+   ]
   },
   {
    "id": "899cc2dc4ccc",
@@ -8507,7 +8992,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:09:20.071Z"
+   "updatedAt": "2026-11-02T00:09:20.071Z",
+   "aliases": [
+    "アイドッグラティ高松店"
+   ]
   },
   {
    "id": "507b8671aa3c",
@@ -8534,7 +9022,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:15:10.935Z"
+   "updatedAt": "2026-11-02T01:15:10.935Z",
+   "aliases": [
+    "アグリドッグラン"
+   ]
   },
   {
    "id": "f6612d19918d",
@@ -8588,7 +9079,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:09:39.869Z"
+   "updatedAt": "2026-11-02T01:09:39.869Z",
+   "aliases": [
+    "アニコム ウェルネス ドッグラン"
+   ]
   },
   {
    "id": "c0f8ec26cca4",
@@ -8612,7 +9106,7 @@
    "shopsMemo": null,
    "phone": "0736-36-8898",
    "url": "https://www.arg2002.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/animalrestgarden_wakayama/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:44.951Z"
@@ -8693,7 +9187,7 @@
    "shopsMemo": null,
    "phone": "086-451-6635",
    "url": "https://teketeke.okayama.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/kurateke11/",
    "source": "公式サイト（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:21:52.221Z"
@@ -8777,7 +9271,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:03:12.814Z"
+   "updatedAt": "2026-11-02T00:03:12.814Z",
+   "aliases": [
+    "オアシスドッグカフェ（淡路ハイウェイオアシス）"
+   ]
   },
   {
    "id": "5833b31b1d1a",
@@ -8801,10 +9298,13 @@
    "shopsMemo": null,
    "phone": "090-3554-0782",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/orchid_dogcafe_and_run/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:21.744Z"
+   "updatedAt": "2026-11-02T00:57:21.744Z",
+   "aliases": [
+    "オーキッド Dog 〜cafe&run〜"
+   ]
   },
   {
    "id": "6f53cb9c0f8f",
@@ -8831,7 +9331,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:45:14.202Z"
+   "updatedAt": "2026-11-01T23:45:14.202Z",
+   "aliases": [
+    "カフェ ノア"
+   ]
   },
   {
    "id": "11567f2863f5",
@@ -8858,7 +9361,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:08.916Z"
+   "updatedAt": "2026-11-02T00:00:08.916Z",
+   "aliases": [
+    "カフェとパン工房 カントリーロード"
+   ]
   },
   {
    "id": "ef53f22eeaac",
@@ -8885,7 +9391,10 @@
    "instagram": "https://www.instagram.com/cafehal_dogrun.hiji/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:47.969Z"
+   "updatedAt": "2026-11-02T07:19:47.969Z",
+   "aliases": [
+    "カフェハル"
+   ]
   },
   {
    "id": "6f90f6af7f27",
@@ -8939,7 +9448,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:13:38.199Z"
+   "updatedAt": "2026-11-02T01:13:38.199Z",
+   "aliases": [
+    "カフェボタン"
+   ]
   },
   {
    "id": "8ef633126dd5",
@@ -8990,10 +9502,13 @@
    "shopsMemo": null,
    "phone": "089-950-4140",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/bsgarden2021/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:38.307Z"
+   "updatedAt": "2026-11-02T00:11:38.307Z",
+   "aliases": [
+    "カフェ＆ドッグラン ビーズガーデン"
+   ]
   },
   {
    "id": "23f4c242e268",
@@ -9179,10 +9694,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun_fsb/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:54:59.987Z"
+   "updatedAt": "2026-11-02T00:54:59.987Z",
+   "aliases": [
+    "サモエドまさるのドッグラン＆RVパーク"
+   ]
   },
   {
    "id": "9089cd9ce190",
@@ -9236,7 +9754,10 @@
    "instagram": null,
    "source": "公式サイト（座標は地点情報で補完確認）",
    "checkedDate": "2026-11-10",
-   "updatedAt": "2026-11-10T03:36:23Z"
+   "updatedAt": "2026-11-10T03:36:23Z",
+   "aliases": [
+    "サーブアイランド"
+   ]
   },
   {
    "id": "4116d4a14ed6",
@@ -9314,7 +9835,7 @@
    "shopsMemo": null,
    "phone": "0855-28-2047",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/tinytot__1998/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:08:47.035Z"
@@ -9368,7 +9889,7 @@
    "shopsMemo": null,
    "phone": "0274-50-9207",
    "url": "https://www.diningkitchen-nh.com/index.html",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/diningkitchen_maharo/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:33.379Z"
@@ -9422,10 +9943,13 @@
    "shopsMemo": null,
    "phone": "090-8784-0032",
    "url": "https://sunnydaysgroup55.com/chillin-grillin/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/chillin_grillin_sunny/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:21.941Z"
+   "updatedAt": "2026-11-02T00:57:21.941Z",
+   "aliases": [
+    "チリグリドーナツ"
+   ]
   },
   {
    "id": "233e0ed71772",
@@ -9452,7 +9976,10 @@
    "instagram": "https://www.instagram.com/napolipizzadituff/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:30.661Z"
+   "updatedAt": "2026-11-02T07:19:30.661Z",
+   "aliases": [
+    "ディタフ"
+   ]
   },
   {
    "id": "0185be0fb03f",
@@ -9476,10 +10003,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/toko_dog_base/",
    "source": "公式Instagram（座標は地点情報で補完確認）",
    "checkedDate": "2026-11-10",
-   "updatedAt": "2026-11-10T03:36:23Z"
+   "updatedAt": "2026-11-10T03:36:23Z",
+   "aliases": [
+    "トコドッグ"
+   ]
   },
   {
    "id": "a38a1e8ee95b",
@@ -9557,10 +10087,13 @@
    "shopsMemo": null,
    "phone": "088-661-3377",
    "url": "https://arpeggio-dog.github.io/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/arpeggio_dog/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:07:13.997Z"
+   "updatedAt": "2026-11-02T00:07:13.997Z",
+   "aliases": [
+    "ドッグカフェ ARPEGGIO"
+   ]
   },
   {
    "id": "8af5636648b6",
@@ -9584,7 +10117,7 @@
    "shopsMemo": null,
    "phone": "0856-52-3033",
    "url": "https://dogrunyuu.jimdofree.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/runyuu311/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:57:44.342Z"
@@ -9611,10 +10144,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafelaqoo_/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:56.463Z"
+   "updatedAt": "2026-11-01T23:47:56.463Z",
+   "aliases": [
+    "ドッグカフェ LaQoo"
+   ]
   },
   {
    "id": "b499c6a1cead",
@@ -9776,7 +10312,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:33.184Z"
+   "updatedAt": "2026-11-02T00:01:33.184Z",
+   "aliases": [
+    "ドッグカフェ＆レストラン ブルスケッタ"
+   ]
   },
   {
    "id": "345f4673cce8",
@@ -9800,7 +10339,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/inumarobi/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:12:12.819Z"
@@ -9908,7 +10447,7 @@
    "shopsMemo": null,
    "phone": "090-1278-2508",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogsalon_hotel_colin810/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:33.072Z"
@@ -9965,7 +10504,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:49:56.946Z"
+   "updatedAt": "2026-11-01T23:49:56.946Z",
+   "aliases": [
+    "ドッグデプト アウトレット 軽井沢プリンス店"
+   ]
   },
   {
    "id": "0df08adeaac9",
@@ -10019,7 +10561,10 @@
    "instagram": "https://www.instagram.com/dogparkoneme/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-03T00:00:33.130Z"
+   "updatedAt": "2026-11-03T00:00:33.130Z",
+   "aliases": [
+    "ドッグパークワンミー"
+   ]
   },
   {
    "id": "ee602d712d58",
@@ -10100,7 +10645,10 @@
    "instagram": null,
    "source": "公式サイト（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:10:15.888Z"
+   "updatedAt": "2026-11-02T01:10:15.888Z",
+   "aliases": [
+    "ドッグヘルス MOZE MOZE"
+   ]
   },
   {
    "id": "858df5899b16",
@@ -10124,7 +10672,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/saga_connect_dogs/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:08:05.648Z"
@@ -10208,7 +10756,10 @@
    "instagram": "https://www.instagram.com/dogrunchacona358/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:11.044Z"
+   "updatedAt": "2026-11-02T04:19:11.044Z",
+   "aliases": [
+    "ドッグラン chacona"
+   ]
   },
   {
    "id": "64b3ccb37324",
@@ -10259,7 +10810,7 @@
    "shopsMemo": null,
    "phone": "090-7826-0212",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/2026ruana/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:00.318Z"
@@ -10286,7 +10837,7 @@
    "shopsMemo": null,
    "phone": "050-3390-1907",
    "url": "https://dogrunann.amebaownd.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrunann99/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:45.015Z"
@@ -10316,7 +10867,10 @@
    "instagram": "https://www.instagram.com/george.t1971/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T07:19:47.932Z"
+   "updatedAt": "2026-11-02T07:19:47.932Z",
+   "aliases": [
+    "ドッグラン ジョルジェ"
+   ]
   },
   {
    "id": "2f2fb28ebe69",
@@ -10340,7 +10894,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/sumibiyakiryoma2023dogrunnoa/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:09:40.033Z"
@@ -10367,7 +10921,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/yuuland_official/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:53:44.141Z"
@@ -10394,7 +10948,7 @@
    "shopsMemo": null,
    "phone": "0748-30-9039",
    "url": "http://with-wan.net/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun_and_cafe_withwan/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:01:07.249Z"
@@ -10451,7 +11005,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:40:49.479Z"
+   "updatedAt": "2026-11-01T23:40:49.479Z",
+   "aliases": [
+    "ドッグランGallop アルジの里"
+   ]
   },
   {
    "id": "56d2447a352f",
@@ -10505,7 +11062,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:38:59.570Z"
+   "updatedAt": "2026-11-01T23:38:59.570Z",
+   "aliases": [
+    "ドッグランLIBERTY"
+   ]
   },
   {
    "id": "f9510a8221d2",
@@ -10583,7 +11143,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dog_run_oomoto/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:12:12.723Z"
@@ -10610,7 +11170,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dog_ran_sakura/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-01T23:53:32.352Z"
@@ -10664,10 +11224,13 @@
    "shopsMemo": null,
    "phone": "070-5429-6272",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/re.m_dogrun_cafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:43.545Z"
+   "updatedAt": "2026-11-02T00:53:43.545Z",
+   "aliases": [
+    "ドッグランとカフェ Re.M"
+   ]
   },
   {
    "id": "e3bbdcb095aa",
@@ -10718,10 +11281,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/d.dana1101/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:54:59.923Z"
+   "updatedAt": "2026-11-02T00:54:59.923Z",
+   "aliases": [
+    "ドッグランカフェ .DANA"
+   ]
   },
   {
    "id": "31039882e298",
@@ -10772,7 +11338,7 @@
    "shopsMemo": null,
    "phone": "070-6520-3950",
    "url": "https://mofuwan.square.site/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/mofuwan.2024/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:58:56.566Z"
@@ -10799,10 +11365,13 @@
    "shopsMemo": null,
    "phone": "080-5208-4672",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun_cafe_petit/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:10:15.906Z"
+   "updatedAt": "2026-11-02T01:10:15.906Z",
+   "aliases": [
+    "ドッグランカフェPetit"
+   ]
   },
   {
    "id": "c98be4b83003",
@@ -10907,10 +11476,13 @@
    "shopsMemo": null,
    "phone": "0120-57-0809",
    "url": "https://bros-j.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogland.bros/",
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:18:05.180Z"
+   "updatedAt": "2026-11-02T01:18:05.180Z",
+   "aliases": [
+    "ドッグランドブロス"
+   ]
   },
   {
    "id": "130e5b7a2deb",
@@ -10937,7 +11509,10 @@
    "instagram": "https://www.instagram.com/_101_barside_/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:21.518Z"
+   "updatedAt": "2026-11-02T04:19:21.518Z",
+   "aliases": [
+    "ドッグランバルサイド"
+   ]
   },
   {
    "id": "247b0f3c7c30",
@@ -10961,7 +11536,7 @@
    "shopsMemo": null,
    "phone": "070-8506-1690",
    "url": "https://dog-suiya.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogsuiya/",
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:09:40.226Z"
@@ -10988,7 +11563,7 @@
    "shopsMemo": null,
    "phone": "045-851-8901",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun.run.run/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:32.979Z"
@@ -11069,7 +11644,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dog_run_ibaraki/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:32.903Z"
@@ -11096,10 +11671,13 @@
    "shopsMemo": null,
    "phone": "086-953-9006",
    "url": "http://www.megaegg.ne.jp/~dogrunbowwow/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/hitomibowwow/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:44.304Z"
+   "updatedAt": "2026-11-02T00:57:44.304Z",
+   "aliases": [
+    "ドッグラン＆カフェ BowWow"
+   ]
   },
   {
    "id": "6d077bf2963d",
@@ -11123,10 +11701,13 @@
    "shopsMemo": null,
    "phone": "0283-25-8816",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cd_dog_cafe/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:58:56.671Z"
+   "updatedAt": "2026-11-02T00:58:56.671Z",
+   "aliases": [
+    "ドッグラン＆カフェ CARPE DIEM"
+   ]
   },
   {
    "id": "eb6e376f4846",
@@ -11150,7 +11731,7 @@
    "shopsMemo": null,
    "phone": "080-2656-6224",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/hugme_dogrun_cafe/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:09:39.849Z"
@@ -11177,7 +11758,7 @@
    "shopsMemo": null,
    "phone": "090-6282-0119",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/cafeplus_marugame/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:09:20.022Z"
@@ -11231,10 +11812,13 @@
    "shopsMemo": null,
    "phone": "080-8758-9274",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/fortuna_since2019/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:38.210Z"
+   "updatedAt": "2026-11-02T00:11:38.210Z",
+   "aliases": [
+    "ドッグラン＆カフェ フォルトゥナ"
+   ]
   },
   {
    "id": "cd5056178423",
@@ -11285,10 +11869,13 @@
    "shopsMemo": null,
    "phone": "090-1032-1501",
    "url": "https://icoi-201805.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogrun_icoi_/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:06:39.514Z"
+   "updatedAt": "2026-11-02T01:06:39.514Z",
+   "aliases": [
+    "ドッグラン＆カフェICOI"
+   ]
   },
   {
    "id": "fa150c2df5c6",
@@ -11315,7 +11902,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:52:46.413Z"
+   "updatedAt": "2026-11-01T23:52:46.413Z",
+   "aliases": [
+    "ドッグラン＆カフェPomP"
+   ]
   },
   {
    "id": "1643575d6d72",
@@ -11366,7 +11956,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogruncafe2023/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:08:24.865Z"
@@ -11393,7 +11983,7 @@
    "shopsMemo": null,
    "phone": null,
    "url": "http://www.onesclub.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/onesclub_takamatsu/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:09:19.920Z"
@@ -11423,7 +12013,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:45:14.137Z"
+   "updatedAt": "2026-11-01T23:45:14.137Z",
+   "aliases": [
+    "ドッグリゾートWoof"
+   ]
   },
   {
    "id": "a8fba4333d24",
@@ -11558,7 +12151,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:33.285Z"
+   "updatedAt": "2026-11-02T00:01:33.285Z",
+   "aliases": [
+    "ハピろー！の森 京都 ドッグラン"
+   ]
   },
   {
    "id": "f6d420be29cd",
@@ -11663,10 +12259,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": "https://yoyaku.dogforesta.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/foresta_kagoshima/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:06:39.338Z"
+   "updatedAt": "2026-11-02T01:06:39.338Z",
+   "aliases": [
+    "フォレスタ鹿児島"
+   ]
   },
   {
    "id": "a5f7ddab4c37",
@@ -11744,10 +12343,13 @@
    "shopsMemo": null,
    "phone": "03-6683-8923",
    "url": "https://bestiestokyo.jp/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/bestiestokyo/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:56:33.407Z"
+   "updatedAt": "2026-11-02T00:56:33.407Z",
+   "aliases": [
+    "ベスティーズ東京"
+   ]
   },
   {
    "id": "e2c258b31759",
@@ -11855,7 +12457,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:06:39.465Z"
+   "updatedAt": "2026-11-02T01:06:39.465Z",
+   "aliases": [
+    "ペット総合ランド ジョン＆メリー"
+   ]
   },
   {
    "id": "a1afe80ea1ef",
@@ -11882,7 +12487,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:09.934Z"
+   "updatedAt": "2026-11-02T00:11:09.934Z",
+   "aliases": [
+    "ホテル TOKIWAN ドッグラン"
+   ]
   },
   {
    "id": "25b2928402b2",
@@ -11909,7 +12517,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:10:03.046Z"
+   "updatedAt": "2026-11-02T00:10:03.046Z",
+   "aliases": [
+    "ホテル旬香 鳥取大山リゾート ドッグラン"
+   ]
   },
   {
    "id": "7877c30d88de",
@@ -11936,7 +12547,10 @@
    "instagram": null,
    "source": "公式サイト（事業者ビジネス情報で住所確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:12:52.607Z"
+   "updatedAt": "2026-11-02T00:12:52.607Z",
+   "aliases": [
+    "ホテル長門はらだ ドッグラン・カフェ"
+   ]
   },
   {
    "id": "56801bb47493",
@@ -11987,7 +12601,7 @@
    "shopsMemo": null,
    "phone": "080-1983-1570",
    "url": "https://mamenoki-park.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/mamenokidogpark/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:56:33.445Z"
@@ -12233,7 +12847,10 @@
    "instagram": "https://www.instagram.com/dog_cafe_reposer/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:21.490Z"
+   "updatedAt": "2026-11-02T04:19:21.490Z",
+   "aliases": [
+    "ルポゼ"
+   ]
   },
   {
    "id": "1456ebf5653e",
@@ -12260,7 +12877,10 @@
    "instagram": "https://www.instagram.com/lessis_moa/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:38.325Z"
+   "updatedAt": "2026-11-02T23:59:38.325Z",
+   "aliases": [
+    "レシズモア"
+   ]
   },
   {
    "id": "3685483311b3",
@@ -12341,7 +12961,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:08:26.114Z"
+   "updatedAt": "2026-11-02T00:08:26.114Z",
+   "aliases": [
+    "ワイズドッグカフェ ル・ジャルダン"
+   ]
   },
   {
    "id": "9901fe6172a1",
@@ -12449,7 +13072,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.265Z"
+   "updatedAt": "2026-11-01T23:51:30.265Z",
+   "aliases": [
+    "七塚原SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "270c38a64db2",
@@ -12503,7 +13129,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:58:50.167Z"
+   "updatedAt": "2026-11-01T23:58:50.167Z",
+   "aliases": [
+    "三木SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "4f4ce2c4fcfe",
@@ -12530,7 +13159,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:58:50.128Z"
+   "updatedAt": "2026-11-01T23:58:50.128Z",
+   "aliases": [
+    "三木SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "bc2a53255522",
@@ -12746,7 +13378,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:33.318Z"
+   "updatedAt": "2026-11-02T00:01:33.318Z",
+   "aliases": [
+    "京都動物愛護センター ドッグラン"
+   ]
   },
   {
    "id": "ca96515b9077",
@@ -12824,7 +13459,7 @@
    "shopsMemo": null,
    "phone": "070-6470-0019",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/takenotuka_dogrun_/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:58:56.624Z"
@@ -12881,7 +13516,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:50:46.033Z"
+   "updatedAt": "2026-11-01T23:50:46.033Z",
+   "aliases": [
+    "佐久平PA ドッグラン（パラダ）"
+   ]
   },
   {
    "id": "47c4534eefae",
@@ -12908,7 +13546,10 @@
    "instagram": null,
    "source": "NEXCO東日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:50:45.712Z"
+   "updatedAt": "2026-11-01T23:50:45.712Z",
+   "aliases": [
+    "佐野SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "2e0a40798b03",
@@ -12989,7 +13630,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:30.033Z"
+   "updatedAt": "2026-11-01T23:55:30.033Z",
+   "aliases": [
+    "八王子農園"
+   ]
   },
   {
    "id": "ec103fe521ec",
@@ -13067,7 +13711,7 @@
    "shopsMemo": null,
    "phone": "0570-018-766",
    "url": "https://beppu-dogresort.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/beppu_dogresort/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:09:39.921Z"
@@ -13124,7 +13768,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.298Z"
+   "updatedAt": "2026-11-01T23:51:30.298Z",
+   "aliases": [
+    "別府湾SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "081ebfb9a484",
@@ -13178,7 +13825,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:58:50.276Z"
+   "updatedAt": "2026-11-01T23:58:50.276Z",
+   "aliases": [
+    "加西SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "8801887473ea",
@@ -13205,7 +13855,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:58:50.306Z"
+   "updatedAt": "2026-11-01T23:58:50.306Z",
+   "aliases": [
+    "勝央SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "5e02f2ba5cb6",
@@ -13475,7 +14128,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.625Z"
+   "updatedAt": "2026-11-01T23:51:30.625Z",
+   "aliases": [
+    "南国SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "bbe47341e1cc",
@@ -13529,7 +14185,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.686Z"
+   "updatedAt": "2026-11-01T23:59:01.686Z",
+   "aliases": [
+    "南条SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "3a42ae027f0c",
@@ -13637,7 +14296,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.664Z"
+   "updatedAt": "2026-11-01T23:59:01.664Z",
+   "aliases": [
+    "双葉SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "3ef13f51cc63",
@@ -13661,10 +14323,13 @@
    "shopsMemo": null,
    "phone": "080-3181-8199",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/leon20230125/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:06:39.616Z"
+   "updatedAt": "2026-11-02T01:06:39.616Z",
+   "aliases": [
+    "古民家カフェ＆ドッグラン レオン"
+   ]
   },
   {
    "id": "c95e3653cb4f",
@@ -13691,7 +14356,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.329Z"
+   "updatedAt": "2026-11-01T23:51:30.329Z",
+   "aliases": [
+    "古賀SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "f57fa302c53b",
@@ -13826,7 +14494,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:07:14.024Z"
+   "updatedAt": "2026-11-02T00:07:14.024Z",
+   "aliases": [
+    "四季灯り"
+   ]
   },
   {
    "id": "ab61f27cab1c",
@@ -13907,7 +14578,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:49:56.857Z"
+   "updatedAt": "2026-11-01T23:49:56.857Z",
+   "aliases": [
+    "国営アルプスあづみの公園 ドッグラン"
+   ]
   },
   {
    "id": "24d2e64952f1",
@@ -14204,7 +14878,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.708Z"
+   "updatedAt": "2026-11-01T23:59:01.708Z",
+   "aliases": [
+    "境川PA（下り）ドッグラン"
+   ]
   },
   {
    "id": "12505861b21f",
@@ -14258,7 +14935,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:58:50.210Z"
+   "updatedAt": "2026-11-01T23:58:50.210Z",
+   "aliases": [
+    "多賀SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "b38cb77d8d43",
@@ -14366,7 +15046,10 @@
    "instagram": "https://www.instagram.com/otaki_kenminnomori/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:11.030Z"
+   "updatedAt": "2026-11-02T04:19:11.030Z",
+   "aliases": [
+    "大多喜県民の森"
+   ]
   },
   {
    "id": "6d91c59ef96b",
@@ -14636,7 +15319,10 @@
    "instagram": null,
    "source": "奈良県公式ページ",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:08.935Z"
+   "updatedAt": "2026-11-02T00:00:08.935Z",
+   "aliases": [
+    "奈良県営うだ・アニマルパーク ドッグラン"
+   ]
   },
   {
    "id": "2840ea8d06ff",
@@ -14717,7 +15403,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:46:23.422Z"
+   "updatedAt": "2026-11-01T23:46:23.422Z",
+   "aliases": [
+    "安濃SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "0fc0798633b2",
@@ -14741,10 +15430,13 @@
    "shopsMemo": null,
    "phone": "080-9644-7895",
    "url": "https://www.forest-bld.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/forestbld2026/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:21.785Z"
+   "updatedAt": "2026-11-02T00:57:21.785Z",
+   "aliases": [
+    "室内ドッグラン FOREST"
+   ]
   },
   {
    "id": "fa8b77b69e00",
@@ -14768,10 +15460,13 @@
    "shopsMemo": null,
    "phone": null,
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/with_dogrun/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:55:44.748Z"
+   "updatedAt": "2026-11-02T00:55:44.748Z",
+   "aliases": [
+    "室内ドッグラン With"
+   ]
   },
   {
    "id": "c64d333e2966",
@@ -14876,10 +15571,13 @@
    "shopsMemo": null,
    "phone": "0555-25-6733",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/fujidogpark/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:55:00.061Z"
+   "updatedAt": "2026-11-02T00:55:00.061Z",
+   "aliases": [
+    "富士ドッグパーク"
+   ]
   },
   {
    "id": "25461572c7ac",
@@ -15068,7 +15766,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.603Z"
+   "updatedAt": "2026-11-01T23:51:30.603Z",
+   "aliases": [
+    "小谷SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "daf2538b7627",
@@ -15149,7 +15850,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:54:07.038Z"
+   "updatedAt": "2026-11-01T23:54:07.038Z",
+   "aliases": [
+    "尾張一宮PA（下り）ドッグラン"
+   ]
   },
   {
    "id": "72d89d15315c",
@@ -15419,7 +16123,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:46:57.366Z"
+   "updatedAt": "2026-11-01T23:46:57.366Z",
+   "aliases": [
+    "島見緑地ドッグラン"
+   ]
   },
   {
    "id": "e72288a8846f",
@@ -15500,7 +16207,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:11:09.981Z"
+   "updatedAt": "2026-11-02T00:11:09.981Z",
+   "aliases": [
+    "川棚グランドホテルお多福 わんファミリー"
+   ]
   },
   {
    "id": "942d36252039",
@@ -15527,7 +16237,10 @@
    "instagram": null,
    "source": "公式サイト（埼玉県公園緑地協会）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:56:17.080Z"
+   "updatedAt": "2026-11-01T23:56:17.080Z",
+   "aliases": [
+    "川越水上公園 ドッグラン"
+   ]
   },
   {
    "id": "0f032595af4d",
@@ -15554,7 +16267,10 @@
    "instagram": null,
    "source": "NEXCO東日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:57:32.581Z"
+   "updatedAt": "2026-11-01T23:57:32.581Z",
+   "aliases": [
+    "市原SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "2e68bf94b90b",
@@ -15581,7 +16297,10 @@
    "instagram": null,
    "source": "NEXCO東日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:50:45.842Z"
+   "updatedAt": "2026-11-01T23:50:45.842Z",
+   "aliases": [
+    "市原SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "a09577954243",
@@ -15632,7 +16351,7 @@
    "shopsMemo": null,
    "phone": "070-7588-0345",
    "url": "https://www.kantakunosato.jp/topic/doguran/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/kantakunosato/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:08:24.790Z"
@@ -15716,7 +16435,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.496Z"
+   "updatedAt": "2026-11-01T23:51:30.496Z",
+   "aliases": [
+    "広川SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "b23f36dd5968",
@@ -15743,7 +16465,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.543Z"
+   "updatedAt": "2026-11-01T23:51:30.543Z",
+   "aliases": [
+    "広川SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "09f79d2592f2",
@@ -15905,7 +16630,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.647Z"
+   "updatedAt": "2026-11-01T23:59:01.647Z",
+   "aliases": [
+    "徳光PA（上り）ドッグラン"
+   ]
   },
   {
    "id": "0623b809d0d8",
@@ -16283,7 +17011,10 @@
    "instagram": null,
    "source": "米子市公式サイト（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:22:38.438Z"
+   "updatedAt": "2026-11-02T00:22:38.438Z",
+   "aliases": [
+    "日野川ドッグラン"
+   ]
   },
   {
    "id": "9c48252f6734",
@@ -16445,7 +17176,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:09:40.242Z"
+   "updatedAt": "2026-11-02T00:09:40.242Z",
+   "aliases": [
+    "月見ヶ丘海浜公園 ドッグラン"
+   ]
   },
   {
    "id": "894dc707d582",
@@ -16688,7 +17422,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:49:56.901Z"
+   "updatedAt": "2026-11-01T23:49:56.901Z",
+   "aliases": [
+    "松本平広域公園ドッグラン"
+   ]
   },
   {
    "id": "7e10340c9863",
@@ -16850,7 +17587,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.378Z"
+   "updatedAt": "2026-11-01T23:51:30.378Z",
+   "aliases": [
+    "桜島SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "369230586280",
@@ -16877,7 +17617,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.612Z"
+   "updatedAt": "2026-11-01T23:59:01.612Z",
+   "aliases": [
+    "梓川SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "fa490ccd8440",
@@ -16931,7 +17674,10 @@
    "instagram": "https://www.instagram.com/dogrun_elf/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T04:19:16.367Z"
+   "updatedAt": "2026-11-02T04:19:16.367Z",
+   "aliases": [
+    "森のドッグラン枝瑠風"
+   ]
   },
   {
    "id": "c225477178a7",
@@ -16955,7 +17701,7 @@
    "shopsMemo": null,
    "phone": "025-532-2000",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/restaurant_foresta/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-01T23:52:09.187Z"
@@ -16982,10 +17728,13 @@
    "shopsMemo": null,
    "phone": "0859-53-8036",
    "url": "https://www.sanin.com/daisen/morinokuni/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/daisen_morinokuni/",
    "source": "公式サイト（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:22:06.915Z"
+   "updatedAt": "2026-11-02T00:22:06.915Z",
+   "aliases": [
+    "森の国 ドッグラン"
+   ]
   },
   {
    "id": "0d5927f471e1",
@@ -17198,10 +17947,13 @@
    "shopsMemo": null,
    "phone": "080-8534-1366",
    "url": "https://okinosu-dog.com",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/okinosu_dog/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:57:44.363Z"
+   "updatedAt": "2026-11-02T00:57:44.363Z",
+   "aliases": [
+    "沖洲ドッグガーデン"
+   ]
   },
   {
    "id": "7c9cd938916b",
@@ -17468,10 +18220,13 @@
    "shopsMemo": null,
    "phone": "084-971-3580",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/uminomieru_dogrun/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:53:44.243Z"
+   "updatedAt": "2026-11-02T00:53:44.243Z",
+   "aliases": [
+    "海の見えるドッグラン"
+   ]
   },
   {
    "id": "f313bd7bc724",
@@ -17741,7 +18496,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:01:07.138Z"
+   "updatedAt": "2026-11-02T00:01:07.138Z",
+   "aliases": [
+    "滋賀農業公園ブルーメの丘 ドッグラン"
+   ]
   },
   {
    "id": "3858d3a43264",
@@ -17768,7 +18526,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:09:39.822Z"
+   "updatedAt": "2026-11-02T01:09:39.822Z",
+   "aliases": [
+    "熊本ドッグラン さんろく"
+   ]
   },
   {
    "id": "703b00bd0069",
@@ -17795,7 +18556,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:57:32.799Z"
+   "updatedAt": "2026-11-01T23:57:32.799Z",
+   "aliases": [
+    "牧之原SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "7a93fb596689",
@@ -17846,10 +18610,13 @@
    "shopsMemo": null,
    "phone": "070-5264-2108",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/inu.damari/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:54:59.715Z"
+   "updatedAt": "2026-11-02T00:54:59.715Z",
+   "aliases": [
+    "犬だまり"
+   ]
   },
   {
    "id": "146320eae63b",
@@ -17873,10 +18640,13 @@
    "shopsMemo": null,
    "phone": "080-3985-2265",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/chainon__dog/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:06:39.267Z"
+   "updatedAt": "2026-11-02T01:06:39.267Z",
+   "aliases": [
+    "犬の保育園・室内ドッグラン Chainon"
+   ]
   },
   {
    "id": "fd6dd77dca51",
@@ -17900,7 +18670,7 @@
    "shopsMemo": null,
    "phone": "090-9781-1511",
    "url": "https://hogoken-cafe.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/wonderful.kadena/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:15:10.994Z"
@@ -17927,7 +18697,7 @@
    "shopsMemo": null,
    "phone": "070-3803-1115",
    "url": "https://hogoken-cafe.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/inucafe_wonderful/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:15:11.015Z"
@@ -18089,7 +18859,7 @@
    "shopsMemo": null,
    "phone": "090-8091-9906",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/hakkocafe_loop/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:00.167Z"
@@ -18332,7 +19102,7 @@
    "shopsMemo": null,
    "phone": "0985-23-2635",
    "url": "http://mppf.or.jp/awaki/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/awaki_m/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:06:39.540Z"
@@ -18470,7 +19240,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.549Z"
+   "updatedAt": "2026-11-01T23:59:01.549Z",
+   "aliases": [
+    "神田PA（上り）ドッグラン"
+   ]
   },
   {
    "id": "d6d17c8da06e",
@@ -18497,7 +19270,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.499Z"
+   "updatedAt": "2026-11-01T23:59:01.499Z",
+   "aliases": [
+    "神田PA（下り）ドッグラン"
+   ]
   },
   {
    "id": "c9c5f509a8f4",
@@ -18578,7 +19354,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:58:50.185Z"
+   "updatedAt": "2026-11-01T23:58:50.185Z",
+   "aliases": [
+    "福山SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "ee2c11e7b7b8",
@@ -18656,7 +19435,7 @@
    "shopsMemo": null,
    "phone": "090-5450-7250",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dog_land_shu_shu/",
    "source": "公式Instagram（住所は地点情報で補完確認）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T01:02:50.439Z"
@@ -18740,7 +19519,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T01:16:46.414Z"
+   "updatedAt": "2026-11-02T01:16:46.414Z",
+   "aliases": [
+    "秋田県立北欧の杜公園 犬の冒険広場"
+   ]
   },
   {
    "id": "713175a2f7a2",
@@ -18956,7 +19738,10 @@
    "instagram": null,
    "source": "和歌山市公式ページ",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:47.565Z"
+   "updatedAt": "2026-11-02T00:00:47.565Z",
+   "aliases": [
+    "紀の川第1緑地ドッグラン"
+   ]
   },
   {
    "id": "8187795c8b65",
@@ -18983,7 +19768,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:46:57.493Z"
+   "updatedAt": "2026-11-01T23:46:57.493Z",
+   "aliases": [
+    "紫雲寺記念公園ドッグラン"
+   ]
   },
   {
    "id": "a15c75fb5540",
@@ -19037,7 +19825,10 @@
    "instagram": "https://www.instagram.com/enq.yoshino/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-03",
-   "updatedAt": "2026-11-02T23:59:46.365Z"
+   "updatedAt": "2026-11-02T23:59:46.365Z",
+   "aliases": [
+    "縁久"
+   ]
   },
   {
    "id": "1e1995d2acc5",
@@ -19064,7 +19855,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:46:23.320Z"
+   "updatedAt": "2026-11-01T23:46:23.320Z",
+   "aliases": [
+    "美合PA（下り）ドッグラン"
+   ]
   },
   {
    "id": "c12eb453275f",
@@ -19115,7 +19909,7 @@
    "shopsMemo": null,
    "phone": "070-9347-5010",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dog_and_donut/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:57:21.916Z"
@@ -19169,7 +19963,7 @@
    "shopsMemo": null,
    "phone": "070-1610-1909",
    "url": "https://tol-app.jp/s/setsukohioki",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/shibafucafehiokisetsuko/",
    "source": "公式サイト（Instagram経由）",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-01T23:49:56.838Z"
@@ -19334,7 +20128,10 @@
    "instagram": null,
    "source": "公式サイト（萩市）",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:21:52.146Z"
+   "updatedAt": "2026-11-02T00:21:52.146Z",
+   "aliases": [
+    "萩ドッグラン"
+   ]
   },
   {
    "id": "962923430921",
@@ -19415,7 +20212,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:08.965Z"
+   "updatedAt": "2026-11-02T00:00:08.965Z",
+   "aliases": [
+    "葛城Garden カフェ＆ドッグラン"
+   ]
   },
   {
    "id": "2a0afda0b04f",
@@ -19442,7 +20242,10 @@
    "instagram": null,
    "source": "NEXCO東日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:50:45.867Z"
+   "updatedAt": "2026-11-01T23:50:45.867Z",
+   "aliases": [
+    "蓮田SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "1c10f72ddd4f",
@@ -19466,7 +20269,7 @@
    "shopsMemo": null,
    "phone": "090-1450-1654",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/paprika.takato/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:55:00.110Z"
@@ -19550,7 +20353,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:02:14.928Z"
+   "updatedAt": "2026-11-02T00:02:14.928Z",
+   "aliases": [
+    "蜻蛉池公園 DogRun & Cafe WAN-TO"
+   ]
   },
   {
    "id": "978a161ea63d",
@@ -19658,7 +20464,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.448Z"
+   "updatedAt": "2026-11-01T23:51:30.448Z",
+   "aliases": [
+    "西紀SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "9bc94047d512",
@@ -19712,7 +20521,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:04.651Z"
+   "updatedAt": "2026-11-01T23:51:04.651Z",
+   "aliases": [
+    "談合坂SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "c4240c47f210",
@@ -19793,7 +20605,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:54:07.075Z"
+   "updatedAt": "2026-11-01T23:54:07.075Z",
+   "aliases": [
+    "豊田上郷SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "f91bc4d1e237",
@@ -19847,7 +20662,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:09.027Z"
+   "updatedAt": "2026-11-02T00:00:09.027Z",
+   "aliases": [
+    "赤膚山ドッグラン フロリアード"
+   ]
   },
   {
    "id": "580a042a65a2",
@@ -19952,10 +20770,13 @@
    "shopsMemo": null,
    "phone": "080-9780-3715",
    "url": "https://icoico1515.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/icoico1515/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:49.172Z"
+   "updatedAt": "2026-11-01T23:48:49.172Z",
+   "aliases": [
+    "道のとちゅう ico_ico"
+   ]
   },
   {
    "id": "37da94c8f7c5",
@@ -20009,7 +20830,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:00:47.533Z"
+   "updatedAt": "2026-11-02T00:00:47.533Z",
+   "aliases": [
+    "道の駅 四季の郷公園 FOOD HUNTER PARK ドッグパーク"
+   ]
   },
   {
    "id": "d5b615af640d",
@@ -20036,7 +20860,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:56.449Z"
+   "updatedAt": "2026-11-01T23:47:56.449Z",
+   "aliases": [
+    "道の駅 織姫の里なかのと ドッグラン"
+   ]
   },
   {
    "id": "77726147de76",
@@ -20090,7 +20917,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:47:56.411Z"
+   "updatedAt": "2026-11-01T23:47:56.411Z",
+   "aliases": [
+    "道の駅 高松 ドッグラン"
+   ]
   },
   {
    "id": "9ea07baaa84e",
@@ -20357,7 +21187,7 @@
    "shopsMemo": null,
    "phone": "089-993-7366",
    "url": "https://dogrun.dogo-forestgarden.com/",
-   "instagram": null,
+   "instagram": "https://www.instagram.com/dogoforestgarden_dogrun/",
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
    "updatedAt": "2026-11-02T00:11:38.334Z"
@@ -20387,7 +21217,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:56:16.932Z"
+   "updatedAt": "2026-11-01T23:56:16.932Z",
+   "aliases": [
+    "道満ドッグラン"
+   ]
   },
   {
    "id": "8075a1becc38",
@@ -20441,7 +21274,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:55:04.449Z"
+   "updatedAt": "2026-11-01T23:55:04.449Z",
+   "aliases": [
+    "那須ガーデンアウトレット ドッグラン"
+   ]
   },
   {
    "id": "d0807beae7f8",
@@ -20465,10 +21301,13 @@
    "shopsMemo": null,
    "phone": "080-9185-5900",
    "url": null,
-   "instagram": null,
+   "instagram": "https://www.instagram.com/nasu_dogran__0812/",
    "source": "公式Instagram",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:56:33.142Z"
+   "updatedAt": "2026-11-02T00:56:33.142Z",
+   "aliases": [
+    "那須ドッグランカフェ le chien heureux"
+   ]
   },
   {
    "id": "96c85ffb24da",
@@ -20522,7 +21361,10 @@
    "instagram": null,
    "source": "NEXCO東日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:57:32.819Z"
+   "updatedAt": "2026-11-01T23:57:32.819Z",
+   "aliases": [
+    "那須高原SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "a0076eb9c62f",
@@ -20549,7 +21391,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:10:03.236Z"
+   "updatedAt": "2026-11-02T00:10:03.236Z",
+   "aliases": [
+    "酸素ルームとドッグランの店 cher"
+   ]
   },
   {
    "id": "8b3d535dc9b7",
@@ -20576,7 +21421,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:08:26.145Z"
+   "updatedAt": "2026-11-02T00:08:26.145Z",
+   "aliases": [
+    "里山の駅 庄原ふらり ドッグラン"
+   ]
   },
   {
    "id": "fe26dc42fe4a",
@@ -20684,7 +21532,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:45:14.249Z"
+   "updatedAt": "2026-11-01T23:45:14.249Z",
+   "aliases": [
+    "金川の森 こもれびの森ドッグラン"
+   ]
   },
   {
    "id": "caf0226f5722",
@@ -20711,7 +21562,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.682Z"
+   "updatedAt": "2026-11-01T23:51:30.682Z",
+   "aliases": [
+    "金立SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "f64178c18013",
@@ -20738,7 +21592,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.707Z"
+   "updatedAt": "2026-11-01T23:51:30.707Z",
+   "aliases": [
+    "金立SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "7685b2ea23a4",
@@ -20792,7 +21649,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:54.188Z"
+   "updatedAt": "2026-11-01T23:48:54.188Z",
+   "aliases": [
+    "鈴鹿PA（上り）ドッグラン"
+   ]
   },
   {
    "id": "81d3023150cc",
@@ -20819,7 +21679,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:48:54.160Z"
+   "updatedAt": "2026-11-01T23:48:54.160Z",
+   "aliases": [
+    "鈴鹿PA（下り）ドッグラン"
+   ]
   },
   {
    "id": "a5b6688961be",
@@ -20873,7 +21736,10 @@
    "instagram": null,
    "source": "NEXCO東日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:22:38.468Z"
+   "updatedAt": "2026-11-02T00:22:38.468Z",
+   "aliases": [
+    "長者原SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "f4a756918ce3",
@@ -20900,7 +21766,10 @@
    "instagram": null,
    "source": "NEXCO東日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-02T00:22:38.489Z"
+   "updatedAt": "2026-11-02T00:22:38.489Z",
+   "aliases": [
+    "長者原SA（下り）ドッグラン わんわん広場"
+   ]
   },
   {
    "id": "4562e997947e",
@@ -20954,7 +21823,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-10",
-   "updatedAt": "2026-11-10T03:36:23Z"
+   "updatedAt": "2026-11-10T03:36:23Z",
+   "aliases": [
+    "長良川SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "f073c39334d8",
@@ -20981,7 +21853,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-10",
-   "updatedAt": "2026-11-10T03:36:23Z"
+   "updatedAt": "2026-11-10T03:36:23Z",
+   "aliases": [
+    "関SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "e0988241b8c4",
@@ -21143,7 +22018,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:57:32.856Z"
+   "updatedAt": "2026-11-01T23:57:32.856Z",
+   "aliases": [
+    "駒ヶ岳SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "94c3b72707bc",
@@ -21170,7 +22048,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:59:01.532Z"
+   "updatedAt": "2026-11-01T23:59:01.532Z",
+   "aliases": [
+    "駒ヶ岳SA（下り）ドッグラン"
+   ]
   },
   {
    "id": "653467530485",
@@ -21305,7 +22186,10 @@
    "instagram": null,
    "source": "NEXCO中日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:58:50.245Z"
+   "updatedAt": "2026-11-01T23:58:50.245Z",
+   "aliases": [
+    "鮎沢PA（上り）ドッグラン"
+   ]
   },
   {
    "id": "68f710649d2e",
@@ -21440,7 +22324,10 @@
    "instagram": null,
    "source": "NEXCO西日本公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:51:30.411Z"
+   "updatedAt": "2026-11-01T23:51:30.411Z",
+   "aliases": [
+    "鹿野SA（上り）ドッグラン"
+   ]
   },
   {
    "id": "ac1f6e5e4883",
@@ -21494,7 +22381,10 @@
    "instagram": null,
    "source": "公式サイト",
    "checkedDate": "2026-11-02",
-   "updatedAt": "2026-11-01T23:49:56.735Z"
+   "updatedAt": "2026-11-01T23:49:56.735Z",
+   "aliases": [
+    "黒姫高原スノーパーク Snow Dog Area"
+   ]
   },
   {
    "id": "f9b7c581bef1",
@@ -21522,6 +22412,33 @@
    "source": "公式サイト",
    "checkedDate": "2026-11-16",
    "updatedAt": "2026-11-16T01:54:30.952Z"
+  },
+  {
+   "id": "a0a20047145b",
+   "name": "DOGRUN & CAFE さんぽ",
+   "displayName": "DOGRUN & CAFE さんぽ（名取）",
+   "dogRun": "yes",
+   "address": "宮城県名取市愛島台5-101-39",
+   "lat": 38.1482922,
+   "lng": 140.8125594,
+   "hours": "夏季 9:00〜18:00／冬季 10:00〜17:00",
+   "closed": "不定休",
+   "fee": null,
+   "reservation": null,
+   "mannersWear": null,
+   "vaccine": null,
+   "sizeLimit": null,
+   "parking": null,
+   "notes": null,
+   "events": null,
+   "memo": "ドッグカフェ併設（わんちゃんFoodあり）。オートキャンプ併設でキャンプエリアは人工芝・ドッグラン可。料金は1日プラン 平日800円／休日1,000円（2頭目・3頭目の追加料金あり）、1ヶ月使い放題3,000円。狂犬病・混合ワクチン接種が利用条件。情報は公式サイトで確認。",
+   "shopsMemo": null,
+   "phone": "070-4022-7677",
+   "url": "https://kjcommunication.net/dogrun/",
+   "instagram": null,
+   "source": "公式サイト",
+   "checkedDate": "2026-11-02",
+   "updatedAt": "2026-11-02T01:18:05.290Z"
   }
  ]
 }
