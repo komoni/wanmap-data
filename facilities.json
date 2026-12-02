@@ -1,4 +1,8 @@
 {
+ "dataset": "dog-facilities-jp",
+ "version": 2,
+ "generatedAt": "2026-12-03",
+ "count": 798,
  "facilities": [
   {
    "id": "e9d3be47b9ff",
