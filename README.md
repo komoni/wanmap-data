@@ -1,12 +1,12 @@
 # wanmap-data（BowWowNow 施設データ配信）
 
-このリポジトリは、iPhone アプリ **BowWowNow（バウワウナウ、旧称：WanMap）** の施設データ配信リポジトリです。開発者は komoni です。
+BowWowNow（バウワウナウ）は、犬の飼い主同士が集まる場所を地図で探せるiPhoneアプリです。個人開発者 komoni が開発しており、現在はTestFlightの招待制ベータです。
+
+このリポジトリは、その BowWowNow（旧称：WanMap）の施設データ配信リポジトリです。アプリが使う施設データを配信しています。
 
 - アプリ本体：https://github.com/komoni/wanmap
 - 公式ページ（LP）：https://komoni.github.io/wanmap/
 - 開発者：https://github.com/komoni
-
-BowWowNow は、犬の飼い主同士が集まる場所を地図で探せるアプリです（開発中・正式リリース前、招待制ベータの段階）。このリポジトリは、そのアプリが使う施設データを配信しています。
 
 ## 収録データ
 
